@@ -11,6 +11,8 @@
 ## Project Part 2:
    [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
 
+   [User Interface Mockups and Storyboard Sequences](https://github.com/Matrix-F25/matrix-events/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+
    [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
 
 ## Risk Level:
