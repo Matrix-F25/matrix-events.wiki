@@ -1,5 +1,52 @@
 
-| AdminFacilityDetailsFragment | ASGVJHASJKK|
-| ---------- | ---------- |
-| adddd      | fgggg      |
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|                  |              |
+|                  |              |
+|                  |              |
+|                  |              |
+
 
