@@ -13,8 +13,7 @@
 
    [User Interface Mockups and Storyboard Sequences](https://github.com/Matrix-F25/matrix-events/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
-   [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
-
+   [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Card)
 ## Risk Level:
    * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
    * Medium: Valuable feature that noticeably improves the project experience but isn’t vital to its core purpose.
