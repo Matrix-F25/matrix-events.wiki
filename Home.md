@@ -11,7 +11,7 @@
 ## Project Part 2:
    [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
 
-   [CRC Cards](https://github.com/orgs/Matrix-F25/projects/5)
+   [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
 
 ## Risk Level:
    * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
