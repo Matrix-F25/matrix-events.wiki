@@ -1,26 +1,28 @@
-## Welcome to the matrix-events wiki!
+# Welcome to the matrix-events wiki!
 
 ## Team Members:
-     Connor Udal
-     Connor McRae
-     Albert Ganut
-     Nikolai Philipenko 
-     Greg Madro 
-     Aswin Renjeevu
+| Name | CCID | GitHub |
+| --- | --- | --- |
+| Connor Udal | udal | ConnorUdal0 |
+| Connor McRae | cjmcrae | connorless |
+| Albert Ganut | ganut | albertganut |
+| Nikolai Philipenko | nphilipe | nikphillydev |
+| Greg Madro | gmadro | gmadro5 |
+| Aswin Renjeevu | renjeevu | Ashmark001 |
 
 ## Project Part 2:
-   * [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
+* [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/Matrix-F25/matrix-events/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
+* [Work Distribution](https://github.com/Matrix-F25/matrix-events/wiki/Work-Distribution#part-2)
 
-   * [User Interface Mockups and Storyboard Sequences](https://github.com/Matrix-F25/matrix-events/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+### Risk Level:
+* Low: Non-critical feature that enhances user experience but isn’t essential to the project.
+* Medium: Valuable feature that noticeably improves the project experience but isn’t vital to its core purpose.
+* High: Critical functionality that is fundamental to the project’s main objective.
 
-   * [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
-## Risk Level:
-   * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
-   * Medium: Valuable feature that noticeably improves the project experience but isn’t vital to its core purpose.
-   * High: Critical functionality that is fundamental to the project’s main objective.
-
-## Story Points:
-   * Level 1: Simple to complete; requires minimal effort and can be finished quickly.
-   * Level 2: Moderately challenging; needs a fair amount of work and time to complete.
-   * Level 3: Complex to handle; requires significant effort and a long implementation time.
+### Story Points:
+* Level 1: Simple to complete; requires minimal effort and can be finished quickly.
+* Level 2: Moderately challenging; needs a fair amount of work and time to complete.
+* Level 3: Complex to handle; requires significant effort and a long implementation time.
 
