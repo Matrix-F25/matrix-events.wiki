@@ -11,6 +11,8 @@
 ## Project Part 2:
    [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
 
+   [CRC Cards](https://github.com/orgs/Matrix-F25/projects/5)
+
 ## Risk Level:
    * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
    * Medium: Valuable feature that noticeably improves the project experience but isn’t vital to its core purpose.
