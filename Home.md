@@ -10,3 +10,14 @@
 
 ## Project Part 2:
    [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
+
+## Risk Level:
+   * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
+   * Medium: Valuable feature that noticeably improves the project experience but isn’t vital to its core purpose.
+   * High: Critical functionality that is fundamental to the project’s main objective.
+
+## Story Points:
+   * Level 1: Simple to complete; requires minimal effort and can be finished quickly.
+   * Level 2: Moderately challenging; needs a fair amount of work and time to complete.
+   * Level 3: Complex to handle; requires significant effort and a long implementation time.
+
