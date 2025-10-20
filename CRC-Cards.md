@@ -58,10 +58,13 @@
 | Detect user actions | Event |
 | Call EventManager to get event data | EventManager |
 | Pass event data to UI display |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Saves to the DB |  |
+| Shows filtered events |  |
+|Creates events |  |
+|Uploads events |  |
+|Update events |  |
+|Delete events |  |
+
 
 ### Enrollment/Registration
 | Responsibilities | Collaborators|
