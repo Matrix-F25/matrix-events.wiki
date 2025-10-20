@@ -22,7 +22,7 @@
 |  |  |
 |  |  |
 
-### Entrant extends Profile
+### Entrant
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | Profile |
@@ -32,7 +32,7 @@
 |  |  |
 |  |  |
 
-### Organizer extends Profile
+### Organizer
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | Profile |
@@ -42,7 +42,7 @@
 |  |  |
 |  |  |
 
-### Admin extends Profile
+### Admin
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | Profile |
@@ -72,7 +72,7 @@
 |  |  |
 |  |  |
 
-### Waitlist extends Enrollment/Registration
+### Waitlist
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
@@ -81,7 +81,7 @@
 |  |  |
 |  |  |
 
-### PendingList extends Enrollment/Registration
+### PendingList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
@@ -90,7 +90,7 @@
 |  |  |
 |  |  |
 
-### CancelledList extends Enrollment/Registration
+### CancelledList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
@@ -99,7 +99,7 @@
 |  |  |
 |  |  |
 
-### AcceptedList extends Enrollment/Registration
+### AcceptedList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
@@ -172,7 +172,7 @@
 |  |  |
 |  |  |
 
-### QRcode
+### QRService
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | Camera |
