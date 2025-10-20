@@ -5,7 +5,7 @@
 <img width="1380" height="450" alt="MockUp4" src="https://github.com/user-attachments/assets/1d92ea39-a3c8-43da-ac17-8e6355d8ffa7" />
 <img width="1380" height="450" alt="MockUp5" src="https://github.com/user-attachments/assets/4660d5c6-03fa-41b0-a1e1-3ea9d364e300" />
 
-<img width="1732" height="300" alt="image" src="https://github.com/user-attachments/assets/6d096e94-75c3-4f82-8cf0-fba9d01eed4d" />
+<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/6d096e94-75c3-4f82-8cf0-fba9d01eed4d" />
 
 
 ## Storyboard Sequences
