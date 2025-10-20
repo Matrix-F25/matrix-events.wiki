@@ -8,4 +8,4 @@
 ## Storyboard Sequences
 insert image(s) of use case flow for each screen
 
-<img width="5677" height="1500" alt="Group 11" src="https://github.com/user-attachments/assets/85f11621-07d9-43cf-9825-6c2e8cca375c" />
+<img width="5677" height="1000" alt="Group 11" src="https://github.com/user-attachments/assets/85f11621-07d9-43cf-9825-6c2e8cca375c" />
