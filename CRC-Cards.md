@@ -1,4 +1,4 @@
-### Profile
+### Profile/User
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Store name | Entrant |
@@ -14,50 +14,67 @@
 | method to update profile |  |
 | method to delete profile |  |
 
-### Entrant
+### Entrant extends Profile
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | Profile |
-|  |  |
+|  | Event |
 
-### Organizer
+### Organizer extends Profile
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
+|  | Profile |
+|  | Event |
 
-### Admin
+### Admin extends Profile
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
+|  | Profile |
+|  | Event |
+
+### UIController
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Detect user actions | Event |
+| Call EventManager to get event data | EventManager |
+| Pass event data to UI display |  |
 
 ### Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
 
-### Waitlist
+### Waitlist extends Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
 
-### PendingList
+### PendingList extends Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
 
-### CancelledList
+### CancelledList extends Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
 
-### AcceptedList
+### AcceptedList extends Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 ### Event
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 ### EventManager
@@ -66,20 +83,49 @@
 | method to create event | Event |
 | method to update event |  |
 | method to delete event |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### Poster
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Store poster image | Entrant |
+| Pop up on interaction | Organizer |
+|  | Admin |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### PosterManager
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| method to create poster | Poster |
+| method to update poster | |
+| method to delete poster | |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 ### Notification
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### QRService
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 ### FirebaseDB
@@ -87,19 +133,33 @@
 | ---------------- | -------------|
 |  | Profile |
 |  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### EventFilter
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | FirebaseDB |
 |  | EventSearch |
+|  |  |
+|  |  |
+|  |  |
 
 ### EventSearch
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### Location
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
