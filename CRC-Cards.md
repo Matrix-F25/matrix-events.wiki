@@ -97,8 +97,8 @@
 ### CancelledList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
+| Stores entrants in the cancelled list of an event | Event |
+|  | Entrant |
 |  |  |
 |  |  |
 |  |  |
@@ -106,8 +106,8 @@
 ### AcceptedList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
+| Stores entrants in the accepted list of an event | Event |
+|  | Entrant |
 |  |  |
 |  |  |
 |  |  |
@@ -198,7 +198,9 @@
 ### Camera (???)
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | QRService |
+| Scans the generated QR code | Entrant |
+| Gets data from the QR code | QRService |
+| Used by the entrant  | |
 |  |  |
 |  |  |
 |  |  |
