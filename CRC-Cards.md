@@ -1,11 +1,11 @@
 ### Profile/User
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Store name | Entrant |
-| Store email | Organizer |
-| Store password | Admin |
-| Store phone number (optional) | FirebaseDB |
-| Store account preferences |  |
+| Stores name | Entrant |
+| Stores email | Organizer |
+| Stores password | Admin |
+| Stores phone number (optional) | FirebaseDB |
+| Stores account preferences |  |
 |  |  |
 |  |  |
 |  |  |
@@ -14,9 +14,9 @@
 ### ProfileManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| method to create profile | Profile |
-| method to update profile |  |
-| method to delete profile |  |
+| Method to create profile | Profile |
+| Method to update profile |  |
+| Method to delete profile |  |
 |  |  |
 |  |  |
 |  |  |
@@ -111,18 +111,22 @@
 ### Event
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+|  | Profile/User (not sure if e,o and a are subclasses) |
+|  | Entrant |
+|  | Organizer |
+|  | Admin |
+|  | UIController |
+|  | EventManager |
+|  | Poster |
+|  | Notification |
+|  | QRService |
 
 ### EventManager
 | Responsibilities | Collaborators |
 | ---------------- | -------------|
-| method to create event | Event |
-| method to update event |  |
-| method to delete event |  |
+| Method to create event | Event |
+| Method to update event |  |
+| Method to delete event |  |
 |  |  |
 |  |  |
 |  |  |
@@ -159,10 +163,38 @@
 |  |  |
 |  |  |
 
-### QRService
+### QRCode
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  | QRCodeManager |
 |  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### QRcode
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | Camera |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+
+### QRCodeManager
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | QRCode |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### Camera (???)
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | QRService |
 |  |  |
 |  |  |
 |  |  |
@@ -171,8 +203,8 @@
 ### FirebaseDB
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile |
-|  |  |
+| Stores all the profile data for every account | Profile |
+| Is queried to get  |  |
 |  |  |
 |  |  |
 |  |  |
@@ -180,8 +212,8 @@
 ### EventFilter
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | FirebaseDB |
-|  | EventSearch |
+| Method to filter event by open/filled | FirebaseDB |
+| Method to filter event by date | EventSearch |
 |  |  |
 |  |  |
 |  |  |
@@ -189,8 +221,8 @@
 ### EventSearch
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
+|  | FirebaseDB |
+|  | EventFilter |
 |  |  |
 |  |  |
 |  |  |
