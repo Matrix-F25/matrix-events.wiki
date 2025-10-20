@@ -58,12 +58,12 @@
 | Detect user actions | Event |
 | Call EventManager to get event data | EventManager |
 | Pass event data to UI display |  |
-| Saves to the DB |  |
-| Shows filtered events |  |
-|Creates events |  |
-|Uploads events |  |
-|Update events |  |
-|Delete events |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 
 ### Enrollment/Registration
@@ -130,10 +130,10 @@
 | Method to create event | Event |
 | Method to update event | FirebaseDB |
 | Method to delete event | Organizer |
-| Method to upload event |  |
-|  |  |
-|  |  |
-|  |  |
+| Method to upload event | |
+| Saves to the DB | |
+| Shows filtered events | |
+| | |
 
 ### Poster
 | Responsibilities | Collaborators|
