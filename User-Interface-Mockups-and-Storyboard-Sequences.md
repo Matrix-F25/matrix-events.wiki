@@ -1,3 +1,6 @@
+# TODO
+- add admin sequence
+
 ## User Interface Mockups
 
 <img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/6d096e94-75c3-4f82-8cf0-fba9d01eed4d" />
