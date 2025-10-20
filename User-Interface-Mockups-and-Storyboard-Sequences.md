@@ -18,7 +18,7 @@
 <img width="822" height="1200" alt="image" src="https://github.com/user-attachments/assets/db6340a6-0cd6-4ecd-8b8d-abd4d6068168" />
 <img width="1900" height="600" alt="image" src="https://github.com/user-attachments/assets/e3a35d01-1613-4fd1-a1f4-34861277918d" />
 <img width="1271" height="600" alt="image" src="https://github.com/user-attachments/assets/27046be6-fadf-4a30-9dd9-53f218795038" />
-<img width="1600" height="650" alt="image" src="https://github.com/user-attachments/assets/0eac209c-1275-48a7-b80a-8d3205b7fa4e" />
+<img width="1600" height="700" alt="image" src="https://github.com/user-attachments/assets/0eac209c-1275-48a7-b80a-8d3205b7fa4e" />
 
 ### Entire Storyboard
 
