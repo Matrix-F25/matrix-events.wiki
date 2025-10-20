@@ -1,11 +1,12 @@
 ## User Interface Mockups
-<img width="1380" height="450" alt="MockUp1" src="https://github.com/user-attachments/assets/b2aa7448-3064-48c7-937d-db209b638606" />
-<img width="1380" height="450" alt="MockUp2" src="https://github.com/user-attachments/assets/4c44fc7e-058c-4805-b847-4bdb8bf6f30d" />
-<img width="1380" height="450" alt="MockUp3" src="https://github.com/user-attachments/assets/c6db91d1-9717-4a63-b7de-22a931bc5d1d" />
-<img width="1380" height="450" alt="MockUp4" src="https://github.com/user-attachments/assets/1d92ea39-a3c8-43da-ac17-8e6355d8ffa7" />
-<img width="1380" height="450" alt="MockUp5" src="https://github.com/user-attachments/assets/4660d5c6-03fa-41b0-a1e1-3ea9d364e300" />
 
 <img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/6d096e94-75c3-4f82-8cf0-fba9d01eed4d" />
+<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/28003d6d-db85-4460-9c61-dd21ea113b3b" />
+<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/30f1ca8d-a816-4311-b160-a47612c47509" />
+<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/cd5ae6d5-04f3-48e5-ab3a-366ef84ae2b0" />
+<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/4f55487b-233f-4017-8108-559b12a8f04f" />
+
+
 
 
 ## Storyboard Sequences
