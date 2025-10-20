@@ -1,10 +1,10 @@
 ### Profile
-| Responsibilities | Collaborators|
-| Store name | Entrant |
-| Store email | Organizer |
-| Store password | Admin |
-| Store phone number (optional) | FirebaseDB |
-| Store account preferences | |
+| Responsibilities              | Collaborators|
+| Store name                    | Entrant      |
+| Store email                   | Organizer    |
+| Store password                | Admin        |
+| Store phone number (optional) | FirebaseDB   |
+| Store account preferences     |              |
 
 ### ProfileManager
 | Responsibilities | Collaborators|
