@@ -6,7 +6,7 @@
 <img width="1360" height="604" alt="MockUp5" src="https://github.com/user-attachments/assets/4660d5c6-03fa-41b0-a1e1-3ea9d364e300" />
 
 test:
-<img width="1294" height="719" alt="image" src="https://github.com/user-attachments/assets/6020a20d-e26f-4bb4-ac32-d4e54b634488" />
+<img width="1294" height="600" alt="image" src="https://github.com/user-attachments/assets/6020a20d-e26f-4bb4-ac32-d4e54b634488" />
 test3:
 <img width="951" height="717" alt="image" src="https://github.com/user-attachments/assets/7faef536-4737-4455-bf3d-3c764076af42" />
 
