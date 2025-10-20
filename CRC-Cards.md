@@ -97,3 +97,8 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
+
+### Location
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  |  |
