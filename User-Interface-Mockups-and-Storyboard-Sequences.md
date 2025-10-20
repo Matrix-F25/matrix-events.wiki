@@ -10,4 +10,4 @@ insert image(s) of use case flow for each screen
 
 
 
-<img width="7903" height="3000" alt="Group 12 (1)" src="https://github.com/user-attachments/assets/51f67fa2-97c9-4568-a087-eea6c0286194" />
+<img width="7903" height="2500" alt="Group 12 (1)" src="https://github.com/user-attachments/assets/51f67fa2-97c9-4568-a087-eea6c0286194" />
