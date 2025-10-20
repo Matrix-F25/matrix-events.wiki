@@ -5,7 +5,7 @@
 | Stores email | Organizer |
 | Stores password | Admin |
 | Stores phone number (optional) | FirebaseDB |
-| Stores account preferences |  |
+| Stores account preferences | |
 |  |  |
 |  |  |
 |  |  |
@@ -163,7 +163,7 @@
 |  |  |
 |  |  |
 
-### QRCode
+### QRCode (could be Java library?)
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | QRCodeManager |
@@ -172,21 +172,21 @@
 |  |  |
 |  |  |
 
-### QRService
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-|  | Camera |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
-
 ### QRCodeManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  | QRCode |
 |  |  |
+|  |  |
+|  |  |
+|  |  |
+
+
+### QRService
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | QRCode |
+|  | Camera |
 |  |  |
 |  |  |
 |  |  |
