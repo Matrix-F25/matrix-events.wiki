@@ -3,7 +3,7 @@
 
 ## User Interface Mockups
 
-<img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/6d096e94-75c3-4f82-8cf0-fba9d01eed4d" />
+<img width="1644" height="400" alt="image" src="https://github.com/user-attachments/assets/ddee727a-cf6e-4b61-a70f-86b24f8f79f9" />
 <img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/28003d6d-db85-4460-9c61-dd21ea113b3b" />
 <img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/30f1ca8d-a816-4311-b160-a47612c47509" />
 <img width="1732" height="450" alt="image" src="https://github.com/user-attachments/assets/cd5ae6d5-04f3-48e5-ab3a-366ef84ae2b0" />
