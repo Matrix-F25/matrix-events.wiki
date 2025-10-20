@@ -126,7 +126,7 @@
 | ---------------- | -------------|
 | Method to create event | Event |
 | Method to update event | FirebaseDB |
-| Method to delete event |  |
+| Method to delete event | Organizer |
 | Method to upload event |  |
 |  |  |
 |  |  |
