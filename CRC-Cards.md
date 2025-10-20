@@ -88,8 +88,8 @@
 ### PendingList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
+| Stores entrants in the pending list of an event | Event |
+|  | Entrant |
 |  |  |
 |  |  |
 |  |  |
