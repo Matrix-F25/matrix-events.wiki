@@ -1,20 +1,23 @@
 ### Profile
-| Responsibilities              | Collaborators|
-| Store name                    | Entrant      |
-| Store email                   | Organizer    |
-| Store password                | Admin        |
-| Store phone number (optional) | FirebaseDB   |
-| Store account preferences     |              |
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Store name | Entrant |
+| Store email | Organizer |
+| Store password | Admin |
+| Store phone number (optional) | FirebaseDB |
+| Store account preferences |  |
 
 ### ProfileManager
 | Responsibilities | Collaborators|
+| ---------------- | -------------|
 | method to create profile | Profile |
 | method to update profile |  |
 | method to delete profile |  |
 
 ### Entrant
 | Responsibilities | Collaborators|
-| ---------------- | Profile |
+| ---------------- | -------------|
+|  | Profile |
 |  |  |
 
 ### Organizer
@@ -59,6 +62,7 @@
 
 ### EventManager
 | Responsibilities | Collaborators |
+| ---------------- | -------------|
 | method to create event | Event |
 | method to update event |  |
 | method to delete event |  |
@@ -80,20 +84,17 @@
 
 ### FirebaseDB
 | Responsibilities | Collaborators|
-| ---------------- | Profile |
+| ---------------- | -------------|
+|  | Profile |
 |  |  |
 
 ### EventFilter
 | Responsibilities | Collaborators|
-| ---------------- | FirebaseDB |
+| ---------------- | -------------|
+|  | FirebaseDB |
 |  | EventSearch |
 
 ### EventSearch
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-|  |  |
-
-### Location
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
