@@ -15,9 +15,9 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Method to create profile | Profile |
-| Method to update profile |  |
+| Method to update profile | FirebaseDB |
 | Method to delete profile |  |
-|  |  |
+| Method to upload profile |  |
 |  |  |
 |  |  |
 |  |  |
@@ -125,9 +125,9 @@
 | Responsibilities | Collaborators |
 | ---------------- | -------------|
 | Method to create event | Event |
-| Method to update event |  |
+| Method to update event | FirebaseDB |
 | Method to delete event |  |
-|  |  |
+| Method to upload event |  |
 |  |  |
 |  |  |
 |  |  |
