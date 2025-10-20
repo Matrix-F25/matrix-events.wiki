@@ -78,7 +78,8 @@
 ### Waitlist
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
+| Stores entrants in the waiting list of an event | Event |
+| Select random entrant in the list and remove that entrant | Entrant |
 |  |  |
 |  |  |
 |  |  |
