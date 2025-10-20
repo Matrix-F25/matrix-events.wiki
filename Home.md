@@ -16,7 +16,6 @@
 * [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
 * [Work Distribution](https://github.com/Matrix-F25/matrix-events/wiki/Work-Distribution#part-2)
 
-[Matrix UI (1).pdf](https://github.com/user-attachments/files/22994248/Matrix.UI.1.pdf)
 
 ### Risk Level:
 * Low: Non-critical feature that enhances user experience but isn’t essential to the project.
