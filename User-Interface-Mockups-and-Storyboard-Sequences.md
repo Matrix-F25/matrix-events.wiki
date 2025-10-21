@@ -33,8 +33,7 @@
 
 ## Entire Storyboard
 
-<img width="700" height="1250" alt="image" src="https://github.com/user-attachments/assets/8386dcbf-d6b9-4d12-b010-600096d81813" />
-
+<img width="680" height="1160" alt="image" src="https://github.com/user-attachments/assets/bace2adf-cdda-4679-89b6-83d4ca39b045" />
 
 
 
