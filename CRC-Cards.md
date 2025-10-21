@@ -86,13 +86,16 @@
 ### EventManager
 | Responsibilities | Collaborators |
 | ---------------- | -------------|
-| Method to create event | Event |
-| Method to update event | FirebaseDB |
-| Method to delete event | Organizer |
-| Method to upload event | FirebaseDB |
-| Saves to the DB | |
-| Shows filtered events | EventFilter|
-| | |
+| Create events | Event |
+| Read events | EventDBConnector |
+| Update events | QRCodeGenerator |
+| Delete events | EventList |
+| Saves events to the DB | PosterList |
+|  | Entrant |
+|  | Organizer |
+|  | EventFilter|
+| | Poster |
+
 
 ### EventDBConnector
 | Responsibilities | Collaborators|
