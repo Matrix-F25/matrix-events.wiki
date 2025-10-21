@@ -3,14 +3,14 @@
 ### ProfileManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to create profile | EntrantDBConnector |
-| Method to update profile | OrganizerDBConnector |
-| Method to delete profile | EntrantList |
-|  | OrganizerList |
+| Method to create profile | EntrantList |
+| Method to update profile | OrganizerList |
+| Method to delete profile | EntrantDBConnector |
+|  | Profile |
 |  | Entrant |
 |  | Organizer |
 |  | Admin |
-|  | Profile |
+|  | |
 
 ### EntrantDBConnector
 | Responsibilities | Collaborators|
@@ -186,37 +186,45 @@
 |  |  |
 |  |  |
 
-### QRCode (could be Java library?)
+### QRCode
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+|  | Event |
+|  | QRCodeGenerator |
 
 ### QRCodeGenerator
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Generate unique QRcodes for newly created events  | QRCode,Organizer |
-| Provide event link or data to the UI after a successful scan | QRService, UIController |
-| QR code/ event database | FirebaseDB |
+| Generate unique QRcodes for newly created events  | EventManager |
+| Provide event link or data to the UI after a successful scan | QRCode |
+| QR code/ event database | |
 |  |  |
 |  |  |
 
 ## Notifications
 
+### Notification
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | Entrant |
+|  | Organizer |
+|  | NotificationList |
+|  |  |
+
+### NotificationList
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | Notification |
+|  | NotificationManager |
+|  |  |
+
 ### NotificationManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
+|  | NotificationList |
+|  | NotificationDBConnector |
 
 ### NotificationDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Connects to FirebaseFirestore database | NotificationManager |
-
-### NotificationList
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-|  |  |
-
-### Notification
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-|  |  |
