@@ -1,15 +1,4 @@
-### Profile
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Stores name | Entrant |
-| Stores email | Organizer |
-| Stores password | Admin |
-| Stores phone number (optional) | FirebaseDB |
-| Stores account preferences | ProfileManger|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+## Profiles: Entrants, and Organizers
 
 ### ProfileManager
 | Responsibilities | Collaborators|
@@ -25,6 +14,23 @@
 ### EntrantList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+
+### OrganizerList
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+
+### Profile
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Stores name | Entrant |
+| Stores email | Organizer |
+| Stores password | Admin |
+| Stores phone number (optional) | FirebaseDB |
+| Stores account preferences | ProfileManger|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### Entrant
 | Responsibilities | Collaborators|
@@ -46,6 +52,8 @@
 |  |  |
 |  |  |
 
+## Admin
+
 ### Admin
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
@@ -56,29 +64,44 @@
 |  |  |
 |  |  |
 
-### UIController
+## Events
+
+### EventManager
+| Responsibilities | Collaborators |
+| ---------------- | -------------|
+| Method to create event | Event |
+| Method to update event | FirebaseDB |
+| Method to delete event | Organizer |
+| Method to upload event | FirebaseDB |
+| Saves to the DB | |
+| Shows filtered events | EventFilter|
+| | |
+
+### EventList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Detect user actions | Event |
-| Call EventManager to get event data | EventManager |
-| Pass event data to UI display |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
-
-### Enrollment/Registration
+### Event
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Entrant Accept/Decline invitation |  Entrant, Event |
-| Accepeted Entrant             | AcceptedList, Event |
-| Declined entrants             | CancelledList, Waitlist |
-| Update event capacity         | Event,FirebaseDB |
-| Confirm Registration          | Event, FirebaseDB   |
-|       |                       |  |
+|  | Profile/User (not sure if e,o and a are subclasses) |
+|  | Entrant |
+|  | Organizer |
+|  | Admin |
+|  | UIController |
+|  | EventManager |
+|  | Poster |
+|  | Notification |
+|  | QRService |
+
+### EventFilter
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Method to filter event by open/filled | FirebaseDB |
+| Method to filter event by date | EventSearch |
+|  |  |
+|  |  |
+|  |  |
 
 ### Waitlist
 | Responsibilities | Collaborators|
@@ -99,7 +122,7 @@
 |  |  |
 |  |  |
 
-### CancelledList
+### DeclinedList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores entrants in the cancelled list of an event        | Event |
@@ -117,29 +140,20 @@
 | Confirmed participant                             | FirebaseDB |
 |  |  |
 
-### Event
+### PosterManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile/User (not sure if e,o and a are subclasses) |
-|  | Entrant |
-|  | Organizer |
-|  | Admin |
-|  | UIController |
-|  | EventManager |
-|  | Poster |
-|  | Notification |
-|  | QRService |
+| method to create poster | Poster |
+| method to update poster | Poster |
+| method to delete poster | FirebaseDB|
+| Upload poster           | FirebaseDB  |
+|  |  |
+|  |  |
+|  |  |
 
-### EventManager
-| Responsibilities | Collaborators |
+### PosterList
+| Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to create event | Event |
-| Method to update event | FirebaseDB |
-| Method to delete event | Organizer |
-| Method to upload event | FirebaseDB |
-| Saves to the DB | |
-| Shows filtered events | EventFilter|
-| | |
 
 ### Poster
 | Responsibilities | Collaborators|
@@ -152,25 +166,42 @@
 |  |  |
 |  |  |
 
-### PosterManager
+### Location
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| method to create poster | Poster |
-| method to update poster | Poster |
-| method to delete poster | FirebaseDB|
-| Upload poster           | FirebaseDB  |
+|  | Map |
+|  | Event |
 |  |  |
 |  |  |
+|  |  |
+
+### Map
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  | Location |
+|  | Waitlist |
+|  |  |
+|  |  |
+|  |  |
+
+## Notifications and Messages
+
+### NotificationManager
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+|  |  |
+
+### NotificationList
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
 |  |  |
 
 ### Notification
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+
+# WHAT ARE THESE
 
 ### QRCode (could be Java library?)
 | Responsibilities | Collaborators|
@@ -189,7 +220,6 @@
 | QR code/ event database | FirebaseDB |
 |  |  |
 |  |  |
-
 
 ### QRService
 | Responsibilities | Collaborators|
@@ -220,38 +250,25 @@
 |  |  |
 |  |  |
 
-### EventFilter
+### UIController
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to filter event by open/filled | FirebaseDB |
-| Method to filter event by date | EventSearch |
+| Detect user actions | Event |
+| Call EventManager to get event data | EventManager |
+| Pass event data to UI display |  |
 |  |  |
-|  |  |
-|  |  |
-
-### EventSearch
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Search for events by keyword/name  | FirebaseDB |
-|                                    | EventFilter |
-| Retrieve event lists | FirebaseDB  |
-|  |  |
-|  |  |
-
-### Location
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
 |  |  |
 |  |  |
 |  |  |
 |  |  |
 |  |  |
 
-### Map
+### Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Entrant Accept/Decline invitation |  Entrant, Event |
+| Accepeted Entrant             | AcceptedList, Event |
+| Declined entrants             | CancelledList, Waitlist |
+| Update event capacity         | Event,FirebaseDB |
+| Confirm Registration          | Event, FirebaseDB   |
+|       |                       |  |
