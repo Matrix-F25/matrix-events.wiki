@@ -9,9 +9,6 @@
 <img width="1732" height="400" alt="image" src="https://github.com/user-attachments/assets/cd5ae6d5-04f3-48e5-ab3a-366ef84ae2b0" />
 <img width="1732" height="400" alt="image" src="https://github.com/user-attachments/assets/4f55487b-233f-4017-8108-559b12a8f04f" />
 
-
-
-
 ## Storyboard Sequences
 
 <img width="1816" height="300" alt="image" src="https://github.com/user-attachments/assets/161c986e-2be9-4e57-bb3f-67988f7416a3" />
@@ -20,7 +17,7 @@
 ### Entrant
 
 <img width="1381" height="400" alt="image" src="https://github.com/user-attachments/assets/dee4aaf2-4acc-43fe-9a68-7552dfa36ea6" />
-<img width="1662" height="650" alt="image" src="https://github.com/user-attachments/assets/42660ef3-ebe8-4ecd-92b1-4fdfecd3230a" />
+<img width="1723" height="600" alt="image" src="https://github.com/user-attachments/assets/f5fed01d-8686-4490-aa30-099fc19bad35" />
 <img width="822" height="1200" alt="image" src="https://github.com/user-attachments/assets/db6340a6-0cd6-4ecd-8b8d-abd4d6068168" />
 <img width="1900" height="600" alt="image" src="https://github.com/user-attachments/assets/e3a35d01-1613-4fd1-a1f4-34861277918d" />
 
