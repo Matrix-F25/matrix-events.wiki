@@ -27,7 +27,17 @@
 * Built layout for team's Wiki (set format, linked pages, built tables, uploaded images, etc.)
 
 ### Albert Ganut
-* test
+* Contributed to Product Backlog
+  * Created the backlog and it's layout 
+  * Added in user stories
+  * Helped asses risk level for user stories
+  * Added details for user stories
+* Helped create UI mockups and Storyboard
+  * Contributed to prototype and the UI of the application, specifically for event details, event update, event view, and the different cases for the notifications pages
+  * Wrote descriptions for the major pages
+  * Looked through Figma to confirm if the user stories were covered
+* Contributed to CRC cards
+  * Added responsibilities and collaborators to some CRC cards
 
 ### Nikolai Philipenko
 * Product Backlog
