@@ -108,7 +108,7 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Hold a collection of events | Event |
-| Provide ability to add, update, and events organizers | EventManager |
+| Provide ability to add, update, and delete events | EventManager |
 
 ### Event
 | Responsibilities | Collaborators|
