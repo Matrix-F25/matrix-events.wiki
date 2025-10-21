@@ -76,12 +76,10 @@
 ### Admin
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Browse and remove user profiles | Profile |
-| Browse and remove posters       | ProfileManager |
-| Browse and remove organizers that violate app policy  | Poster |
-| Browse and remove notifications | Organizer |
-|  |  |
-|  |  |
+| Browse and remove user profiles | ProfileManager |
+| Browse and remove posters       | EventManager |
+| Browse and remove organizers that violate app policy  | NotificationManager |
+| Browse and remove notifications |  |
 
 
 ## Events
