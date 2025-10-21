@@ -26,7 +26,7 @@
 * User Interface Mockups and Storyboard Sequences
   * Helped determine entrant, organizer, and admin responsibilities in the application
   * Defined the entrant and organizer view of the application 
-  * Refined selection process from event creation, registration open / close, and lottery selection loop
+  * Refined selection process from event creation, registration open / close, and lottery selection loop and modelled this selection process in the UI
   * Organized UI into defined sequences of events
 * CRC Cards
   * Identified key abstractions and interactions between classes and classes with the database
