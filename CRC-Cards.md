@@ -224,8 +224,8 @@
 | ---------------- | -------------|
 | Stores organizer message | Entrant |
 | Stores organizer/entrant details | Organizer |
-| To be read/unread | NotificationList |
-| To be sent to entrants |  |
+| Tracks read/unread status | NotificationList |
+|  |  |
 
 ### NotificationList
 | Responsibilities | Collaborators|
