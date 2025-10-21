@@ -152,17 +152,6 @@
 | Confirmed participant                             | FirebaseDB |
 |  |  |
 
-### PosterManager
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| method to create poster | Poster |
-| method to update poster | Poster |
-| method to delete poster | FirebaseDB|
-| Upload poster           | FirebaseDB  |
-|  |  |
-|  |  |
-|  |  |
-
 ### PosterList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
@@ -196,12 +185,29 @@
 |  |  |
 |  |  |
 
+### QRCode (could be Java library?)
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+
+### QRCodeGenerator
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Generate unique QRcodes for newly created events  | QRCode,Organizer |
+| Provide event link or data to the UI after a successful scan | QRService, UIController |
+| QR code/ event database | FirebaseDB |
+|  |  |
+|  |  |
+
 ## Notifications and Messages
 
 ### NotificationManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
+
+### NotificationDBConnector
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
 
 ### NotificationList
 | Responsibilities | Collaborators|
@@ -213,23 +219,16 @@
 | ---------------- | -------------|
 |  |  |
 
-# WHAT ARE THESE
+# WHAT ARE THESE / DO WE NEED THEM
 
-### QRCode (could be Java library?)
+### PosterManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Generate scannable QR codes containing event links | QRCodeManager |
-| Provide QR code image | UIController, Organizer  |
+| method to create poster | Poster |
+| method to update poster | Poster |
+| method to delete poster | FirebaseDB|
+| Upload poster           | FirebaseDB  |
 |  |  |
-|  |  |
-|  |  |
-
-### QRCodeManager
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Generate unique QRcodes for newly created events  | QRCode,Organizer |
-| Provide event link or data to the UI after a successful scan | QRService, UIController |
-| QR code/ event database | FirebaseDB |
 |  |  |
 |  |  |
 
