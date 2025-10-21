@@ -1,4 +1,3 @@
-
 ## Profiles (Entrant, Organizer, Admin)
 
 ### Profile
@@ -7,7 +6,7 @@
 | Stores name | Entrant |
 | Stores email | Organizer |
 | Stores password | ProfileManager |
-| Stores phone number |  |
+| Stores optional phone number |  |
 | Stores account preferences | |
 |  |  |
 
@@ -16,19 +15,17 @@
 | ---------------- | -------------|
 | Create profiles | EntrantList |
 | Read profiles | OrganizerList |
-| Update profiles | Entrant |
-| Delete profiles | Profile |
+| Update profiles | EntrantDBConnector |
+| Delete profiles | OrganizerDBConnector |
 |  | Admin |
-|  | EntrantDBConnector |
-|  | OrganizerDBConnector |
 |  |  |
 
 ### EntrantDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Connects to Firestore database | ProfileManager |
-| Writes entrants to Firestore |  |
-| Reads entrants from Firestore |  |
+| Writes entrants to FirestoreDB |  |
+| Reads entrants from FirestoreDB |  |
 
 ### OrganizerDBConnector
 | Responsibilities | Collaborators|
@@ -52,26 +49,22 @@
 ### Entrant
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Model an entrant in the system  | Profile  |
-|  | ProfileManager |
+| Model an entrant in the system  | Profile |
 |  | EntrantList |
 |  | EventManager |
-|  | Event |
 |  | Notification |
-|  | WaitList |
-|  | PendingList |
-|  | AcceptedList |
-|  | DeclinedList |
+|  |  |
+|  |  |
 
 ### Organizer
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Model an organizer in the system  | Profile  |
-|  | ProfileManager |
 |  | OrganizerList |
 |  | EventManager |
-|  | Event |
 |  | Notification |
+|  |  |
+|  |  |
 
 ### Admin
 | Responsibilities | Collaborators|
@@ -83,165 +76,150 @@
 
 
 ## Events
+
 ### EventManager
 | Responsibilities | Collaborators |
 | ---------------- | -------------|
-| Create events | Event |
+| Create events | EventList |
 | Read events | EventDBConnector |
 | Update events | QRCodeGenerator |
-| Delete events | EventList |
-| Saves events to the DB | PosterList |
-|  | Entrant |
-|  | Organizer |
-|  | EventFilter|
-| | Poster |
+| Delete events | PosterList |
+| Saves events to the DB |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 
 ### EventDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Connects to Firestore database | EventManager |
-| Writes events to Firestore |  |
-| Reads events from Firestore |  |
+| Writes events to FirestoreDB |  |
+| Reads events from Firestore DB|  |
 
 ### EventList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Hold a collection of events | Event |
 | Provide ability to add, update, and delete events | EventManager |
+|  | EventFIlter  |
 
 ### Event
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile/User (not sure if e,o and a are subclasses) |
-|  | Entrant |
+| Model an event in the system | EventManager |
+| Provide getter and setter methods | EventList |
+| Hold the event’s name, description, poster, and all necessary dates | Location |
 |  | Organizer |
-|  | Admin |
-|  | UIController |
-|  | EventManager |
+|  | Entrant |
+|  | WaitList |
+|  | AcceptedList |
+|  | DeclinedList |
+|  | PendingList |
+|  | QRCode |
 |  | Poster |
-|  | Notification |
-|  | QRService |
 
 ### EventFilter
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to filter event by open/filled | FirebaseDB |
-| Method to filter event by date | EventSearch |
-|  |  |
-|  |  |
+| Container for filter parameters during event search | EventList |
 |  |  |
 
 ### Waitlist
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores entrants in the waiting list of an event | Event |
-| Select random entrant in the list and remove that entrant | Entrant |
-|  |  |
-|  |  |
-|  |  |
+| Store entrants in the waiting list of an event | Event |
+| Select random entrant in the list and remove that entrant | EntrantList |
+| Notify entrants in the list they have NOT been selected | Organizer |
 |  |  |
 
 ### PendingList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores entrants in the pending list of an event | Event |
-|  Deadline for Invitation                        | LotteryEngine, Notification |
-|  |  |
-|  |  |
+| Store entrants in the pending list of an event | Event |
+| Notify entrants in the list they have been selected | Organizer |
+|  | EntrantList |
 |  |  |
 
 ### DeclinedList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores entrants in the cancelled list of an event        | Event |
-| Remove cancelled entrants from accepted or pending lists | AcceptedList, PendingList|
-| updated cancellation data                                | FirebaseDB |
-|  |  |
-|  |  |
+| Store entrants in the cancelled list of an event | Event |
+|  | EntrantList |
 
 ### AcceptedList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores entrants in the accepted list of an event | Event |
-| Allow organizer to view and export confirmed list | Organizer |
-| Notify entrants/successful registration           | Notification |
-| Confirmed participant                             | FirebaseDB |
-|  |  |
+| Store entrants in the accepted list of an event | Event |
+| Export entrants to CSV | Notification |
 
 ### PosterList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Hold a collection of posters| poster|
-| | Event Manager|
+| Hold a collection of posters | Poster |
+| | Event Manager |
 
 ### Poster
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Store poster image | Entrant |
-| Pop up on interaction | Organizer |
-| Delete posters        | Admin |
-| organizer upload/update the poster | Organizer,PosterManager |
-|  |  |
-|  |  |
+| Store a poster image | Event |
+| Getter and settlers for image and important attributes | PosterList |
 |  |  |
 
 ### Location
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Store user geolocation | Map |
-|  | Event |
-|  |  |
-|  |  |
-|  |  |
+| Store a geolocation (coordinates) | Map |
+| | Event |
 
 ### Map
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Display User locations for event | Location |
-|  | Waitlist |
-|  | Event |
-|  |  |
-|  |  |
+| Model a map | Location |
+| Store a list of locations on the map | Waitlist |
 
 ### QRCode
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Event |
-|  | QRCodeGenerator |
+| Store a QRCode image | Event |
+| Provide encoded QRCode data when queried | QRCodeGenerator |
 
 ### QRCodeGenerator
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Generate unique QRcodes for newly created events  | EventManager |
-| Provide event link or data to the UI after a successful scan | QRCode |
-| QR code/ event database | |
-|  |  |
-|  |  |
+| Generate a unique QRCode for an event  | EventManager |
+| | QRCode |
 
 ## Notifications
 
 ### Notification
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores organizer message | Entrant |
-| Stores organizer/entrant details | Organizer |
-| Tracks read/unread status | NotificationList |
+| Store a string message from an organizer to an entrant | Entrant |
+| Tracks read / unread status for receiving entity (always entrant) | Organizer |
+| | NotificationList |
 
 ### NotificationList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores notifications | Notification |
-| Methods to add and remove notifications | NotificationManager |
+| Stores a list of notifications | Notification |
+|  | NotificationManager |
 |  |  |
 
 ### NotificationManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | NotificationList |
-|  | NotificationDBConnector |
+| Create notifications | NotificationList |
+| Read notifications | NotificationDBConnector |
+| Update notifications | Admin  |
+| Delete notifications |  |
+| Send notifications to NotificationList |  |
 
 ### NotificationDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Connects to FirebaseFirestore database | NotificationManager |
+| Connects to Firestore database | NotificationManager |
+| Writes notifications to FirestoreDB |  |
+| Reads notifications from FirestoreDB |  |
+
