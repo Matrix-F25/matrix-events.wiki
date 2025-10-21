@@ -33,8 +33,22 @@
   * Verified that user stories were covered by CRC set
 
 ### Greg Madro
-* test
-
+* Contributed to Product Backlog
+  * Helped describe the user stories in own words
+  * Helped fill out the acceptance criteria for user stories
+  * Labeled the user stories risk and story point levels
+  * Moved user stories into their proper backlogs
+  * Labeled user stories for the half-way checkpoint
+* Contributed to User Interface Mockups and Storyboard Sequences
+  * Helped with the front and backend design of the UI/storyboard
+  * Helped brainstorm different ideas and features for our UI
+  * Helped with the design of frames
+  * Helped make sure the UI covered all of the user stories
+* Contributed to CRC Cards
+  * Helped identify classes that met the user stories and our UI design
+  * Added Contributors to many of the classes
+  * Added Responsibilities to many of the classes
+  * Helped format the CRC Cards
 ### Aswin Renjeevu
 * test
 
