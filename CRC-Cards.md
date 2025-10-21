@@ -3,12 +3,13 @@
 ### ProfileManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to create profile | EntrantList |
-| Method to update profile | OrganizerList |
-| Method to delete profile | EntrantDBConnector |
-|  | Profile |
-|  | Entrant |
-|  | Organizer |
+| Create profiles | EntrantList |
+| Read profiles | OrganizerList |
+| Update profiles | Entrant |
+| Delete profiles | Profile |
+|  | Admin |
+|  | EntrantDBConnector |
+|  | OrganizerDBConnector |
 |  | Admin |
 |  | |
 
