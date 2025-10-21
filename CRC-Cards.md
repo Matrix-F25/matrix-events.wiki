@@ -187,7 +187,7 @@
 ### Location
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Map |
+| Store user geolocation | Map |
 |  | Event |
 |  |  |
 |  |  |
