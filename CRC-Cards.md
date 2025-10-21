@@ -217,9 +217,9 @@
 ### Notification
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Entrant |
-|  | Organizer |
-|  | NotificationList |
+| Stores organizer message | Entrant |
+| Stores organizer | Organizer |
+| To be read/unread | NotificationList |
 |  |  |
 
 ### NotificationList
