@@ -10,7 +10,7 @@
 |  | Admin |
 |  | EntrantDBConnector |
 |  | OrganizerDBConnector |
-|  | Admin |
+|  |  |
 |  | |
 
 ### EntrantDBConnector
