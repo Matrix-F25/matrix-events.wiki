@@ -64,6 +64,9 @@
   * Helped fill out the acceptance criteria for user stories
   * Labeled the user stories risk and story point levels
 
+* Contributed to wiki page.
+  * wrote down story Points and Risk Level. 
+
 # Part 3
 ### Connor Udal
 * test
