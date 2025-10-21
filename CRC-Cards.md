@@ -1,5 +1,16 @@
 
 ## Profiles (Entrant, Organizer, Admin)
+
+### Profile
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Stores name | Entrant |
+| Stores email | Organizer |
+| Stores password | ProfileManager |
+| Stores phone number |  |
+| Stores account preferences | |
+|  |  |
+
 ### ProfileManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
@@ -61,19 +72,6 @@
 |  | EventManager |
 |  | Event |
 |  | Notification |
-
-### Profile
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Stores name | Entrant |
-| Stores email | Organizer |
-| Stores password | Admin |
-| Stores phone number (optional) | FirebaseDB |
-| Stores account preferences | ProfileManger|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ### Admin
 | Responsibilities | Collaborators|
