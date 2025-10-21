@@ -1,6 +1,15 @@
 # Part 2
 ### Connor Udal
-* test
+* Contribute to Product Backlog
+ * assessed risk factors for user stories
+ * Re-explained user stories
+*Contributed to UI mockups and Storyboard
+ * Brainstormed the implementation of notifications and the formatting of UI
+ * Built out many of the pages in Figma
+ * Wrote descriptions for the major pages
+ * checked and confirmed all User stories were covered
+* Contributed to CRC cards
+ * Filled out some responsibilities and collaborators
 
 ### Connor McRae
 * Contributed to Product Backlog
