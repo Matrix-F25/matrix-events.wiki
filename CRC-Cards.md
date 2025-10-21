@@ -76,12 +76,13 @@
 ### Admin
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Remove user profiles            | Profile, ProfileManager|
-| Remove posters                  | Poster, PosterManger|
-| Remove organizers that violate policy  | Organizer, FirebaseDB   |
+| Browse and remove user profiles | Profile |
+| Browse and remove posters       | ProfileManager |
+| Browse and remove organizers that violate app policy  | Poster |
+| Browse and remove notifications | Organizer |
 |  |  |
 |  |  |
-|  |  |
+
 
 ## Events
 ### EventManager
