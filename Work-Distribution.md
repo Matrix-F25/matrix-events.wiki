@@ -25,7 +25,7 @@
   * Helped refactor user stories to be concise with realistic acceptance criteria that makes sense with respect to our application
 * User Interface Mockups and Storyboard Sequences
   * Helped determine entrant, organizer, and admin responsibilities in the application
-  * Defined the entrant and organizer view of the application 
+  * Defined the entrant and organizer views of the application with respect to their responsibilities
   * Refined selection process from event creation, registration open / close, and lottery selection loop and modelled this selection process in the UI
   * Organized UI into defined sequences of events
 * CRC Cards
