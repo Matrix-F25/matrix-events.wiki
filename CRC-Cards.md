@@ -1,4 +1,4 @@
-## Profiles: Entrants, and Organizers
+## Profiles: Entrant and Organizers
 
 ### ProfileManager
 | Responsibilities | Collaborators|
