@@ -24,6 +24,14 @@
 |  |  |
 |  |  |
 
+### EntrantDBConnector
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+
+### OrganizerDBConnector
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+
 ### EntrantList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
@@ -76,6 +84,10 @@
 | Saves to the DB | |
 | Shows filtered events | EventFilter|
 | | |
+
+### EventDBConnector
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
 
 ### EventList
 | Responsibilities | Collaborators|
