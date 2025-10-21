@@ -34,7 +34,6 @@
   * Added details for user stories
 * Helped create UI mockups and Storyboard
   * Contributed to prototype and the UI of the application, specifically for event details, event update, event view, and the different cases for the notifications pages
-  * Wrote descriptions for the major pages
   * Looked through Figma to confirm if the user stories were covered
 * Contributed to CRC cards
   * Added responsibilities and collaborators to some CRC cards
