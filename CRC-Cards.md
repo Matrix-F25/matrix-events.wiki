@@ -45,26 +45,22 @@
 |  | ProfileManager |
 |  | EntrantList |
 |  | EventManager |
+|  | Event |
 |  | Notification |
 |  | WaitList |
 |  | PendingList |
 |  | AcceptedList |
 |  | DeclinedList |
-Waitlist
-Event
-Event, Notification
-Profile
-ProfileManager
 
 ### Organizer
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile |
+| Model an organizer in the system  | Profile  |
+|  | ProfileManager |
+|  | OrganizerList |
+|  | EventManager |
 |  | Event |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+|  | Notification |
 
 ### Profile
 | Responsibilities | Collaborators|
