@@ -223,9 +223,9 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores organizer message | Entrant |
-| Stores organizer | Organizer |
+| Stores organizer/entrant details | Organizer |
 | To be read/unread | NotificationList |
-|  |  |
+| To be sent to entrants |  |
 
 ### NotificationList
 | Responsibilities | Collaborators|
