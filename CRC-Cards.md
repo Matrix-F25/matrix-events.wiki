@@ -172,7 +172,8 @@
 ### PosterList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-
+| | poster|
+| | Event Manager|
 ### Poster
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
