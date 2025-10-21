@@ -1,4 +1,17 @@
-## Profiles: Entrant and Organizers
+### Profile
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Stores name | Entrant |
+| Stores email | Organizer |
+| Stores password | Admin |
+| Stores phone number (optional) | FirebaseDB |
+| Stores account preferences | ProfileManger|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+## Entrant and Organizer
 
 ### ProfileManager
 | Responsibilities | Collaborators|
@@ -18,19 +31,6 @@
 ### OrganizerList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-
-### Profile
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Stores name | Entrant |
-| Stores email | Organizer |
-| Stores password | Admin |
-| Stores phone number (optional) | FirebaseDB |
-| Stores account preferences | ProfileManger|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ### Entrant
 | Responsibilities | Collaborators|
