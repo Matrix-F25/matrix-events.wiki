@@ -21,7 +21,16 @@
 * test
 
 ### Nikolai Philipenko
-* test
+* Product Backlog
+  * Helped refactor user stories to be concise with realistic acceptance criteria that makes sense with respect to our application
+* User Interface Mockups and Storyboard Sequences
+  * Helped determine entrant, organizer, and admin responsibilities in the application
+  * Defined the entrant and organizer view of the application 
+  * Refined selection process from event creation, registration open / close, and lottery selection loop
+  * Organized UI into defined sequences of events
+* CRC Cards
+  * Identified key abstractions and interactions between classes and classes with the database
+  * Verified that user stories were covered by CRC set
 
 ### Greg Madro
 * test
