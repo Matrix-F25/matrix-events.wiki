@@ -232,7 +232,7 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores notifications | Notification |
-|  | NotificationManager |
+| Methods to add and remove notifications | NotificationManager |
 |  |  |
 
 ### NotificationManager
