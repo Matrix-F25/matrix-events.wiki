@@ -60,9 +60,9 @@
   * Helped format the CRC Cards
 ### Aswin Renjeevu
 * Contributed to Product Backlog
-  * Helped describe the user stories in own words
-  * Helped fill out the acceptance criteria for user stories
-  * Labeled the user stories risk and story point levels
+  * Assisted in rewriting user stories in my own words.
+  * Contributed to completing the acceptance criteria for each user story
+  * Assigned risk and story point levels to the user stories.
 
 * Contributed to wiki page.
   * wrote down story Points and Risk Level. 
