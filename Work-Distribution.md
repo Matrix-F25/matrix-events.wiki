@@ -59,7 +59,7 @@
   * Added Responsibilities to many of the classes
   * Helped format the CRC Cards
 ### Aswin Renjeevu
-  * Contributed to Product Backlog
+* Contributed to Product Backlog
   * Helped describe the user stories in own words
   * Helped fill out the acceptance criteria for user stories
   * Labeled the user stories risk and story point levels
