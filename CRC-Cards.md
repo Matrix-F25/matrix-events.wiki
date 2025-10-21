@@ -1,4 +1,4 @@
-### Profile/User
+### Profile
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores name | Entrant |
@@ -21,6 +21,10 @@
 |  |  |
 |  |  |
 |  |  |
+
+### EntrantList
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
 
 ### Entrant
 | Responsibilities | Collaborators|
