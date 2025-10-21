@@ -100,11 +100,15 @@
 ### EventDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Connects to FirebaseFirestore database | EventManager |
+| Connects to Firestore database | EventManager |
+| Writes events to Firestore |  |
+| Reads events from Firestore |  |
 
 ### EventList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Hold a collection of events | Event |
+| Provide ability to add, update, and events organizers | EventManager |
 
 ### Event
 | Responsibilities | Collaborators|
