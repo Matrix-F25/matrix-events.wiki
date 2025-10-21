@@ -41,10 +41,15 @@
 ### Entrant
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Model an entrant in the system  |   |
-|  |  |
-|  |  |
-|  |  |
+| Model an entrant in the system  | Profile  |
+|  | ProfileManager |
+|  | EntrantList |
+|  | EventManager |
+|  | Notification |
+|  | WaitList |
+|  | PendingList |
+|  | AcceptedList |
+|  | DeclinedList |
 Waitlist
 Event
 Event, Notification
