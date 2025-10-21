@@ -8,7 +8,6 @@
 | Stores password | ProfileManager |
 | Stores optional phone number |  |
 | Stores account preferences | |
-|  |  |
 
 ### ProfileManager
 | Responsibilities | Collaborators|
@@ -18,7 +17,6 @@
 | Update profiles | EntrantDBConnector |
 | Delete profiles | OrganizerDBConnector |
 |  | Admin |
-|  |  |
 
 ### EntrantDBConnector
 | Responsibilities | Collaborators|
@@ -53,8 +51,6 @@
 |  | EntrantList |
 |  | EventManager |
 |  | Notification |
-|  |  |
-|  |  |
 
 ### Organizer
 | Responsibilities | Collaborators|
@@ -63,8 +59,6 @@
 |  | OrganizerList |
 |  | EventManager |
 |  | Notification |
-|  |  |
-|  |  |
 
 ### Admin
 | Responsibilities | Collaborators|
@@ -73,7 +67,6 @@
 | Browse and remove posters       | EventManager |
 | Browse and remove organizers that violate app policy  | NotificationManager |
 | Browse and remove notifications |  |
-
 
 ## Events
 
@@ -85,18 +78,13 @@
 | Update events | QRCodeGenerator |
 | Delete events | PosterList |
 | Saves events to the DB |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
 
 ### EventDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Connects to Firestore database | EventManager |
 | Writes events to FirestoreDB |  |
-| Reads events from Firestore DB|  |
+| Reads events from Firestore DB |  |
 
 ### EventList
 | Responsibilities | Collaborators|
@@ -124,7 +112,6 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Container for filter parameters during event search | EventList |
-|  |  |
 
 ### Waitlist
 | Responsibilities | Collaborators|
@@ -132,7 +119,6 @@
 | Store entrants in the waiting list of an event | Event |
 | Select random entrant in the list and remove that entrant | EntrantList |
 | Notify entrants in the list they have NOT been selected | Organizer |
-|  |  |
 
 ### PendingList
 | Responsibilities | Collaborators|
