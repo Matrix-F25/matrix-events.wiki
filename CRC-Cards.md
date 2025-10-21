@@ -230,7 +230,7 @@
 ### NotificationList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Notification |
+| Stores notifications | Notification |
 |  | NotificationManager |
 |  |  |
 
