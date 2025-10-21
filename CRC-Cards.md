@@ -5,7 +5,7 @@
 | Stores email | Organizer |
 | Stores password | Admin |
 | Stores phone number (optional) | FirebaseDB |
-| Stores account preferences | |
+| Stores account preferences | ProfileManger|
 |  |  |
 |  |  |
 |  |  |
@@ -15,9 +15,9 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Method to create profile | Profile |
-| Method to update profile | FirebaseDB |
-| Method to delete profile |  |
-| Method to upload profile |  |
+| Method to update profile | profile, FirebaseDB |
+| Method to delete profile | Profile, FirebaseDB   |
+| Method to upload profile | FirebaseDB  |
 |  |  |
 |  |  |
 |  |  |
@@ -25,11 +25,11 @@
 ### Entrant
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile |
-|  | Event |
-|  |  |
-|  |  |
-|  |  |
+| Join or Leave waiting list for event  |  Waitlist |
+| View available events                 | Event     |
+| Accept/ Decline invitation            | Event, Notification    |
+| View registration history             |  Profile |
+| Update/ Delete profile info           | ProfileManager |
 |  |  |
 
 ### Organizer
@@ -45,9 +45,9 @@
 ### Admin
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Profile |
-|  | Event |
-|  |  |
+| Remove user profiles            | Profile, ProfileManager|
+| Remove posters                  | Poster, PosterManger|
+| Remove organizers that violate policy  | Organizer, FirebaseDB   |
 |  |  |
 |  |  |
 |  |  |
@@ -69,11 +69,12 @@
 ### Enrollment/Registration
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Entrant Accept/Decline invitation |  Entrant, Event |
+| Accepeted Entrant             | AcceptedList, Event |
+| Declined entrants             | CancelledList, Waitlist |
+| Update event capacity         | Event,FirebaseDB |
+| Confirm Registration          | Event, FirebaseDB   |
+|       |                       |  |
 
 ### Waitlist
 | Responsibilities | Collaborators|
@@ -89,7 +90,7 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores entrants in the pending list of an event | Event |
-|  | Entrant |
+|  Deadline for Invitation                        | LotteryEngine, Notification |
 |  |  |
 |  |  |
 |  |  |
@@ -97,9 +98,9 @@
 ### CancelledList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores entrants in the cancelled list of an event | Event |
-|  | Entrant |
-|  |  |
+| Stores entrants in the cancelled list of an event        | Event |
+| Remove cancelled entrants from accepted or pending lists | AcceptedList, PendingList|
+| updated cancellation data                                | FirebaseDB |
 |  |  |
 |  |  |
 
@@ -107,9 +108,9 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | Stores entrants in the accepted list of an event | Event |
-|  | Entrant |
-|  |  |
-|  |  |
+| Allow organizer to view and export confirmed list | Organizer |
+| Notify entrants/successful registration           | Notification |
+| Confirmed participant                             | FirebaseDB |
 |  |  |
 
 ### Event
@@ -131,9 +132,9 @@
 | Method to create event | Event |
 | Method to update event | FirebaseDB |
 | Method to delete event | Organizer |
-| Method to upload event | |
+| Method to upload event | FirebaseDB |
 | Saves to the DB | |
-| Shows filtered events | |
+| Shows filtered events | EventFilter|
 | | |
 
 ### Poster
@@ -141,8 +142,8 @@
 | ---------------- | -------------|
 | Store poster image | Entrant |
 | Pop up on interaction | Organizer |
-|  | Admin |
-|  |  |
+| Delete posters        | Admin |
+| organizer upload/update the poster | Organizer,PosterManager |
 |  |  |
 |  |  |
 |  |  |
@@ -151,9 +152,9 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 | method to create poster | Poster |
-| method to update poster | |
-| method to delete poster | |
-|  |  |
+| method to update poster | Poster |
+| method to delete poster | FirebaseDB|
+| Upload poster           | FirebaseDB  |
 |  |  |
 |  |  |
 |  |  |
@@ -170,8 +171,8 @@
 ### QRCode (could be Java library?)
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | QRCodeManager |
-|  |  |
+| Generate scannable QR codes containing event links | QRCodeManager |
+| Provide QR code image | UIController, Organizer  |
 |  |  |
 |  |  |
 |  |  |
@@ -179,9 +180,9 @@
 ### QRCodeManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | QRCode |
-|  |  |
-|  |  |
+| Generate unique QRcodes for newly created events  | QRCode,Organizer |
+| Provide event link or data to the UI after a successful scan | QRService, UIController |
+| QR code/ event database | FirebaseDB |
 |  |  |
 |  |  |
 
@@ -189,9 +190,9 @@
 ### QRService
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | QRCode |
-|  | Camera |
-|  |  |
+| Handle QR code scanning process using camera  | Camera, QRCodeManager|
+| Redirect user to the correct event details  | UIController, Event|
+| entrant if the QR code is invalid           |Notification  |
 |  |  |
 |  |  |
 
@@ -209,9 +210,9 @@
 ### FirebaseDB
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Stores all the profile data for every account | Profile |
-| Is queried to get  |  |
-|  |  |
+| Stores all the (profile, events, posters, waitlists, notifications) data for every account | Profile,events,posters, waitlists, notifications |
+|  create, read, update, and delete                                                         | ProfileManager, EventManager, PosterManager |
+| data updates                                                                             | Event, Entrant, Organizer |
 |  |  |
 |  |  |
 
@@ -227,9 +228,9 @@
 ### EventSearch
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | FirebaseDB |
-|  | EventFilter |
-|  |  |
+| Search for events by keyword/name  | FirebaseDB |
+|                                    | EventFilter |
+| Retrieve event lists | FirebaseDB  |
 |  |  |
 |  |  |
 
