@@ -172,8 +172,9 @@
 ### PosterList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| | poster|
+| Hold a collection of posters| poster|
 | | Event Manager|
+
 ### Poster
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
