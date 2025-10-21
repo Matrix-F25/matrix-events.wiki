@@ -227,7 +227,6 @@
 | Stores organizer message | Entrant |
 | Stores organizer/entrant details | Organizer |
 | Tracks read/unread status | NotificationList |
-|  |  |
 
 ### NotificationList
 | Responsibilities | Collaborators|
