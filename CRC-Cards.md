@@ -1,36 +1,26 @@
-### Profile
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Stores name | Entrant |
-| Stores email | Organizer |
-| Stores password | Admin |
-| Stores phone number (optional) | FirebaseDB |
-| Stores account preferences | ProfileManger|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
-## Entrant and Organizer
-
+## Profiles (Entrant, Organizer, Admin)
 ### ProfileManager
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Method to create profile | Profile |
-| Method to update profile | profile, FirebaseDB |
-| Method to delete profile | Profile, FirebaseDB   |
-| Method to upload profile | FirebaseDB  |
-|  |  |
-|  |  |
-|  |  |
+| Method to create profile | EntrantDBConnector |
+| Method to update profile | OrganizerDBConnector |
+| Method to delete profile | EntrantList |
+|  | OrganizerList |
+|  | Entrant |
+|  | Organizer |
+|  | Admin |
+|  | Profile |
 
 ### EntrantDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Connects to FirebaseFirestore database | ProfileManager |
 
 ### OrganizerDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Connects to FirebaseFirestore database | ProfileManager |
 
 ### EntrantList
 | Responsibilities | Collaborators|
@@ -60,7 +50,18 @@
 |  |  |
 |  |  |
 
-## Admin
+### Profile
+| Responsibilities | Collaborators|
+| ---------------- | -------------|
+| Stores name | Entrant |
+| Stores email | Organizer |
+| Stores password | Admin |
+| Stores phone number (optional) | FirebaseDB |
+| Stores account preferences | ProfileManger|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ### Admin
 | Responsibilities | Collaborators|
@@ -73,7 +74,6 @@
 |  |  |
 
 ## Events
-
 ### EventManager
 | Responsibilities | Collaborators |
 | ---------------- | -------------|
@@ -88,6 +88,7 @@
 ### EventDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Connects to FirebaseFirestore database | EventManager |
 
 ### EventList
 | Responsibilities | Collaborators|
@@ -198,7 +199,7 @@
 |  |  |
 |  |  |
 
-## Notifications and Messages
+## Notifications
 
 ### NotificationManager
 | Responsibilities | Collaborators|
@@ -208,6 +209,7 @@
 ### NotificationDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Connects to FirebaseFirestore database | NotificationManager |
 
 ### NotificationList
 | Responsibilities | Collaborators|
@@ -218,68 +220,3 @@
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
 |  |  |
-
-# WHAT ARE THESE / DO WE NEED THEM
-
-### PosterManager
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| method to create poster | Poster |
-| method to update poster | Poster |
-| method to delete poster | FirebaseDB|
-| Upload poster           | FirebaseDB  |
-|  |  |
-|  |  |
-|  |  |
-
-### QRService
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Handle QR code scanning process using camera  | Camera, QRCodeManager|
-| Redirect user to the correct event details  | UIController, Event|
-| entrant if the QR code is invalid           |Notification  |
-|  |  |
-|  |  |
-
-### Camera (???)
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Scans the generated QR code | Entrant |
-| Gets data from the QR code | QRService |
-| Used by the entrant  | |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
-### FirebaseDB
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Stores all the (profile, events, posters, waitlists, notifications) data for every account | Profile,events,posters, waitlists, notifications |
-|  create, read, update, and delete                                                         | ProfileManager, EventManager, PosterManager |
-| data updates                                                                             | Event, Entrant, Organizer |
-|  |  |
-|  |  |
-
-### UIController
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Detect user actions | Event |
-| Call EventManager to get event data | EventManager |
-| Pass event data to UI display |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
-### Enrollment/Registration
-| Responsibilities | Collaborators|
-| ---------------- | -------------|
-| Entrant Accept/Decline invitation |  Entrant, Event |
-| Accepeted Entrant             | AcceptedList, Event |
-| Declined entrants             | CancelledList, Waitlist |
-| Update event capacity         | Event,FirebaseDB |
-| Confirm Registration          | Event, FirebaseDB   |
-|       |                       |  |
