@@ -196,9 +196,9 @@
 ### Map
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-|  | Location |
+| Display User locations for event | Location |
 |  | Waitlist |
-|  |  |
+|  | Event |
 |  |  |
 |  |  |
 
