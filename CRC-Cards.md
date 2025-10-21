@@ -11,21 +11,26 @@
 |  | EntrantDBConnector |
 |  | OrganizerDBConnector |
 |  |  |
-|  | |
 
 ### EntrantDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Connects to FirebaseFirestore database | ProfileManager |
+| Connects to Firestore database | ProfileManager |
+| Writes entrants to Firestore |  |
+| Reads entrants from Firestore |  |
 
 ### OrganizerDBConnector
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Connects to FirebaseFirestore database | ProfileManager |
+| Connects to Firestore database | ProfileManager |
+| Writes organizers to Firestore |  |
+| Reads organizers from Firestore |  |
 
 ### EntrantList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Hold a collection of entrants | Entrant |
+| Provide ability to add, update, and delete entrants | ProfileManager |
 
 ### OrganizerList
 | Responsibilities | Collaborators|
