@@ -35,16 +35,21 @@
 ### OrganizerList
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
+| Hold a collection of organizers | Organizer |
+| Provide ability to add, update, and delete organizers | ProfileManager |
 
 ### Entrant
 | Responsibilities | Collaborators|
 | ---------------- | -------------|
-| Join or Leave waiting list for event  |  Waitlist |
-| View available events                 | Event     |
-| Accept/ Decline invitation            | Event, Notification    |
-| View registration history             |  Profile |
-| Update/ Delete profile info           | ProfileManager |
+| Model an entrant in the system  |   |
 |  |  |
+|  |  |
+|  |  |
+Waitlist
+Event
+Event, Notification
+Profile
+ProfileManager
 
 ### Organizer
 | Responsibilities | Collaborators|
