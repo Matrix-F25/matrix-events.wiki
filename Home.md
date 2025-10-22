@@ -27,3 +27,7 @@
 * Level 2: Moderately challenging; needs a fair amount of work and time to complete.
 * Level 3: Complex to handle; requires significant effort and a long implementation time.
 
+## Project Part 3:
+* [UML Class Diagram](https://github.com/Matrix-F25/matrix-events/wiki/UML-Class-Diagram)
+* [Sprint Planning and Reviews](https://github.com/Matrix-F25/matrix-events/wiki/Sprint-Planning-and-Reviews)
+* [Work Distribution](https://github.com/Matrix-F25/matrix-events/wiki/Work-Distribution#part-3)
