@@ -75,8 +75,9 @@
 
 * Contributed to wiki page.
   * wrote down story Points and Risk Level. 
-*Contributed to CRC cards
-   *Added responsibilities and collaborators to couple CRC cards.
+
+* Contributed to CRC cards
+   * Added responsibilities and collaborators to couple CRC cards.
 
 # Part 3
 ### Connor Udal
