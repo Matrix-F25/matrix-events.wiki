@@ -1,5 +1,11 @@
-# Sprint 1: October XX - October XX
+# Sprint 1: October 26 - October 29
 ## Sprint Planning
+ - create DB, basic DB connector class
+ - BASIC event class, event manager
+ - BASIC profile class, profile manager
+ - BASIC
+
+
 ### User Stories Planned and Assigned
 * Connor Udal: (US XX.XX.XX) [estimated time: ]
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
