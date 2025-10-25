@@ -13,8 +13,9 @@
 <img width="300" height="70" alt="image" src="https://github.com/user-attachments/assets/b6fe126b-e08e-4a09-ba20-aa95463c2168" />
    
  - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
- - rework figma login + signup
+ - rework figma login + signup, no password, only device ID. If device ID DNE in DB, must input profile information, else profile info extracted from DB?
 
+#### 
 
 
 ### User Stories Planned and Assigned
