@@ -3,7 +3,8 @@
  - create DB, basic DB connector class
  - BASIC event class, event manager
  - BASIC profile class, profile manager
- - BASIC
+ - BASIC notification class, notification manager
+ - identify the activities
 
 
 ### User Stories Planned and Assigned
