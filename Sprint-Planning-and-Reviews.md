@@ -1,6 +1,7 @@
 # Sprint 1: October 26 - October 29
 ## Sprint Planning
- - create DB, basic DB connector class
+ - create DB, link DB to project
+ - BASIC DB connector class
  - BASIC event class, event manager
  - BASIC profile class, profile manager
  - BASIC notification class, notification manager
