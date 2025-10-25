@@ -1,7 +1,7 @@
 # Sprint 1: October 26 - October 29
 ## Sprint Planning
  - create DB, link DB to project
- - design DB schema (determine unique IDs for each saved class)
+ - design DB schema (what collections we need, determine unique IDs for each collection)
    - profile: device ID
    - event class: Firebase ID (unique to a collection)
    - ... other saved shit
