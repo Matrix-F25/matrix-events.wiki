@@ -9,7 +9,7 @@
  - BASIC event class, event manager
  - BASIC profile class, profile manager
  - BASIC notification class, notification manager
- - identify the activities, create activity class + .xml file for each
+ - TODAY: identify the activities, create activity class + .xml file for each
  - entrant activities:
 <img width="300" height="70" alt="image" src="https://github.com/user-attachments/assets/fc4a4e39-ab75-4207-96a6-991b646eb0fd" />
 
