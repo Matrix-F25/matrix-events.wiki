@@ -4,7 +4,13 @@
  - BASIC event class, event manager
  - BASIC profile class, profile manager
  - BASIC notification class, notification manager
- - identify the activities
+ - identify the activities, create activity class + .xml file for each
+   - entrant activities:
+<img width="696" height="170" alt="image" src="https://github.com/user-attachments/assets/fc4a4e39-ab75-4207-96a6-991b646eb0fd" />
+   - organizer activities:
+<img width="551" height="134" alt="image" src="https://github.com/user-attachments/assets/b6fe126b-e08e-4a09-ba20-aa95463c2168" />
+   - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
+
 
 
 ### User Stories Planned and Assigned
