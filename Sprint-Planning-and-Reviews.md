@@ -38,6 +38,8 @@
    - check if device ID exists in DB (query profile manager)
    - If device ID DNE in DB, must input profile information and request profile create from profile manager
    - navigate to event search activity after login / signup
+ - assume main activity IS login/sign up activity.
+ - have login navigate to search activity, signup to signup fragment, then to search activity
 
 * Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
