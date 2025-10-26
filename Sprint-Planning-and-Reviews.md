@@ -25,6 +25,7 @@
 
 #### Sprint Goals
  - Everything you make NEEDS unit test - this is part of our deliverables
+ - JavaDoc is ALSO part of our deliverables, this is required stuff
 
 
 ### User Stories Planned and Assigned
