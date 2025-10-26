@@ -1,6 +1,7 @@
 # Sprint 1: October 26 - October 29
 ## Sprint Planning
 
+#### Stretch Goals
  - notification activity UI
  - entrant search activity UI
  - entrant my events activity UI
