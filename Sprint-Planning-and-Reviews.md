@@ -10,8 +10,7 @@
  - BASIC profile class, profile manager
  - BASIC notification class, notification manager
    
- - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
-<img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
+
 
 
  - profile activity UI, includes settings fragment
