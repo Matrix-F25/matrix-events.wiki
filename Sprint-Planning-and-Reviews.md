@@ -1,7 +1,6 @@
 # Sprint 1: October 26 - October 29
 ## Sprint Planning
 
-
  - notification activity UI
  - entrant search activity UI
  - entrant my events activity UI
@@ -22,12 +21,14 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
  - entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
- - intent unit test
+ - intent unit tests for navigation bar fragment
+ - intent unit tests for entrant my events <-> organizer my events activity navigation
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
  - BASIC profile class, profile manager
  - (stretch) BASIC notification class, notification manager
+ - unit tests
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
@@ -39,7 +40,7 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
    - ... other saved shit
  - BASIC DB connector class
  - BASIC event class, event manager
-
+ - unit tests
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
@@ -50,6 +51,7 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
    - navigate to event search activity after login / signup
  - assume main activity IS login/sign up activity.
  - have login navigate to search activity, signup to signup fragment, then to search activity
+ - intent unit tests
  - event details fragment mockup
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
