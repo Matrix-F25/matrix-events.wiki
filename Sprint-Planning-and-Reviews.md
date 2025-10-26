@@ -16,54 +16,54 @@
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
  - [ ] navigation bar fragment (class + .xml), need image buttons that navigate to all activities
- - connect navigation bar to ALL activities
+ - [ ] connect navigation bar to ALL activity pages (constraint layout bottom, right, left)
 <img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
 
- - entrant my events <-> organizer my events activity navigation
+ - [ ] entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
- - intent unit tests for navigation bar fragment
- - intent unit tests for entrant my events <-> organizer my events activity navigation
+ - [ ] intent unit tests for navigation bar fragment
+ - [ ] intent unit tests for entrant my events <-> organizer my events activity navigation
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - BASIC profile class, profile manager
- - (stretch) BASIC notification class, notification manager
- - unit tests
+ - [ ] BASIC profile class, profile manager
+ - [ ] (stretch) BASIC notification class, notification manager
+ - [ ] unit tests
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - create DB, link DB to project
- - design DB schema (what collections we need, determine unique IDs for each collection)
+ - [ ] create DB, link DB to project
+ - [ ] design DB schema (what collections we need, determine unique IDs for each collection)
    - profile: device ID
    - event class: Firebase ID (unique to a collection)
    - ... other saved shit
- - BASIC DB connector class
- - BASIC event class, event manager
- - unit tests
+ - [ ] BASIC DB connector class
+ - [ ] BASIC event class, event manager
+ - [ ] unit tests
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - rework figma login + signup UI
+ - [ ] rework figma login + signup UI
    - no password, only device ID. 
    - check if device ID exists in DB (query profile manager)
    - If device ID DNE in DB, must input profile information and request profile create from profile manager
    - navigate to event search activity after login / signup
- - assume main activity IS login/sign up activity.
- - have login navigate to search activity, signup to signup fragment, then to search activity
- - intent unit tests
- - event details fragment mockup
+ - [ ] assume main activity IS login/sign up activity.
+ - [ ] have login navigate to search activity, signup to signup fragment, then to search activity
+ - [ ] intent unit tests
+ - [ ] event details fragment mockup
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - profile activity UI, includes Settings fragment
+ - [ ] profile activity UI, includes Settings fragment
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - event create page fragment
+ - [ ] event create page fragment
 <img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
 
- - entrant search activity UI *** NAVIGATION BAR NOT INCLUDED
+ - [ ] entrant search activity UI *** NAVIGATION BAR NOT INCLUDED
 <img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
 
 ## Sprint Retrospective
