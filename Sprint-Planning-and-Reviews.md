@@ -1,14 +1,6 @@
 # Sprint 1: October 26 - October 29
 ## Sprint Planning
- - create DB, link DB to project
- - design DB schema (what collections we need, determine unique IDs for each collection)
-   - profile: device ID
-   - event class: Firebase ID (unique to a collection)
-   - ... other saved shit
- - BASIC DB connector class
- - BASIC event class, event manager
- - BASIC profile class, profile manager
- - BASIC notification class, notification manager
+
 
  - notification activity UI
  - entrant search activity UI
@@ -32,6 +24,19 @@
 
 
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
+* Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+
+ - FINALIZE  activities, create activity class + .xml file for each
+ - create DB, link DB to project
+ - design DB schema (what collections we need, determine unique IDs for each collection)
+   - profile: device ID
+   - event class: Firebase ID (unique to a collection)
+   - ... other saved shit
+ - BASIC DB connector class
+ - BASIC event class, event manager
+ - BASIC profile class, profile manager
+ - (stretch) BASIC notification class, notification manager
+
 * Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
  - rework figma login + signup UI
@@ -41,10 +46,6 @@
    - navigate to event search activity after login / signup
  - assume main activity IS login/sign up activity.
  - have login navigate to search activity, signup to signup fragment, then to search activity
-
-* Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
-
- - FINALIZE  activities, create activity class + .xml file for each
 
 * Greg Madro: (US XX.XX.XX) [estimated time: ]
 
