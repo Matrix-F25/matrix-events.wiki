@@ -54,6 +54,12 @@
 
 * Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
+ - event create page fragment
+<img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
+
+ - entrant search activity UI *** NAVIGATION BAR NOT INCLUDED
+<img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
+
 ## Sprint Retrospective
 ### What went well
 * 
