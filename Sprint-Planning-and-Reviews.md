@@ -26,6 +26,10 @@
 
 ### User Stories Planned and Assigned
 * Connor Udal: (US XX.XX.XX) [estimated time: ]
+
+ - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
+<img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
+
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
 * Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
