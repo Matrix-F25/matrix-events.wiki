@@ -13,7 +13,7 @@
 
 
 ### User Stories Planned and Assigned
-* Connor Udal: (US XX.XX.XX) [estimated time: ]
+Connor Udal: (US XX.XX.XX) [estimated time: ]
 
  - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
  - connect navigation bar to ALL activities
@@ -22,9 +22,8 @@
  - entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
-
-* Connor McRae: (US XX.XX.XX) [estimated time: ]
-* Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+Connor McRae: (US XX.XX.XX) [estimated time: ]
+Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
  - FINALIZE  activities, create activity class + .xml file for each
  - create DB, link DB to project
@@ -37,7 +36,7 @@
  - BASIC profile class, profile manager
  - (stretch) BASIC notification class, notification manager
 
-* Albert Ganut: (US XX.XX.XX) [estimated time: ]
+Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
  - rework figma login + signup UI
    - no password, only device ID. 
@@ -48,11 +47,11 @@
  - have login navigate to search activity, signup to signup fragment, then to search activity
  - event details fragment mockup
 
-* Greg Madro: (US XX.XX.XX) [estimated time: ]
+Greg Madro: (US XX.XX.XX) [estimated time: ]
 
  - profile activity UI, includes Settings fragment
 
-* Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
+Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
  - event create page fragment
 <img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
