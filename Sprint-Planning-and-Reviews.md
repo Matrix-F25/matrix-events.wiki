@@ -22,7 +22,9 @@
  - notification activity UI
  - entrant home activity UI
  - finish organizer settings figma UI
-#### 
+
+#### Sprint Goals
+ - Everything you make NEEDS unit test - this is part of our deliverables
 
 
 ### User Stories Planned and Assigned
