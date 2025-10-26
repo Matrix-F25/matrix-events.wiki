@@ -32,7 +32,6 @@ Connor McRae: (US XX.XX.XX) [estimated time: ]
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - FINALIZE  activities, create activity class + .xml file for each
  - create DB, link DB to project
  - design DB schema (what collections we need, determine unique IDs for each collection)
    - profile: device ID
