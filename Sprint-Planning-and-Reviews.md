@@ -46,6 +46,7 @@
    - navigate to event search activity after login / signup
  - assume main activity IS login/sign up activity.
  - have login navigate to search activity, signup to signup fragment, then to search activity
+ - event details fragment mockup
 
 * Greg Madro: (US XX.XX.XX) [estimated time: ]
 
