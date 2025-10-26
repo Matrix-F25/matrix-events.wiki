@@ -30,8 +30,9 @@
 
  - rework figma login + signup UI
    - no password, only device ID. 
-   - If device ID DNE in DB, must input profile information, 
-   - else profile info extracted from DB and User can use the app
+   - check if device ID exists in DB (query profile manager)
+   - If device ID DNE in DB, must input profile information and request profile create from profile manager
+   - navigate to event search activity after login / signup
 
 * Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
