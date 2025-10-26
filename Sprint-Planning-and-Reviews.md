@@ -21,6 +21,7 @@
  - profile activity UI
  - notification activity UI
  - entrant home activity UI
+ - finish organizer settings figma UI
 #### 
 
 
