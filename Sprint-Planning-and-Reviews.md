@@ -22,7 +22,13 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
  - entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
+ - intent unit test
+
 Connor McRae: (US XX.XX.XX) [estimated time: ]
+
+ - BASIC profile class, profile manager
+ - (stretch) BASIC notification class, notification manager
+
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
  - FINALIZE  activities, create activity class + .xml file for each
@@ -33,8 +39,7 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
    - ... other saved shit
  - BASIC DB connector class
  - BASIC event class, event manager
- - BASIC profile class, profile manager
- - (stretch) BASIC notification class, notification manager
+
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
