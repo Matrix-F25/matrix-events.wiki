@@ -11,10 +11,7 @@
  - BASIC notification class, notification manager
    
  - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
- - rework figma login + signup UI
-   - no password, only device ID. 
-   - If device ID DNE in DB, must input profile information, 
-   - else profile info extracted from DB and User can use the app
+
  - profile activity UI, includes settings fragment
  - notification activity UI
  - entrant search activity UI
@@ -30,7 +27,14 @@
 * Connor Udal: (US XX.XX.XX) [estimated time: ]
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
 * Albert Ganut: (US XX.XX.XX) [estimated time: ]
+
+ - rework figma login + signup UI
+   - no password, only device ID. 
+   - If device ID DNE in DB, must input profile information, 
+   - else profile info extracted from DB and User can use the app
+
 * Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+
  - FINALIZE  activities, create activity class + .xml file for each
 
 * Greg Madro: (US XX.XX.XX) [estimated time: ]
