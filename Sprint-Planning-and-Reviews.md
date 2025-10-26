@@ -9,11 +9,7 @@
  - BASIC event class, event manager
  - BASIC profile class, profile manager
  - BASIC notification class, notification manager
-   
 
-
-
- - profile activity UI, includes settings fragment
  - notification activity UI
  - entrant search activity UI
  - entrant my events activity UI
@@ -29,6 +25,7 @@
 
  - navigation bar fragment (class + .xml), need image buttons that navigate to all activities
 <img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
+
  - entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
@@ -47,6 +44,9 @@
  - FINALIZE  activities, create activity class + .xml file for each
 
 * Greg Madro: (US XX.XX.XX) [estimated time: ]
+
+ - profile activity UI, includes Settings fragment
+
 * Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 ## Sprint Retrospective
