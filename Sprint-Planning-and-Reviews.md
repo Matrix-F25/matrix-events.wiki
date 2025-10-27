@@ -7,9 +7,10 @@
  - entrant my events activity UI
  - organizer my events activity UI
 
-#### Sprint Goals
+### REQUIRED Sprint Metrics
  - Everything you make NEEDS unit test - this is part of our deliverables
  - JavaDoc is ALSO part of our deliverables, this is required stuff
+ - Update FIGMA as required
 
 
 ### User Stories Planned and Assigned
