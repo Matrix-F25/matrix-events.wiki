@@ -64,7 +64,10 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
  - [ ] event create page fragment
 <img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
 
- - [ ] entrant search activity UI *** NAVIGATION BAR NOT INCLUDED
+ - [ ] event list view fragment:
+<img width="796" height="145" alt="image" src="https://github.com/user-attachments/assets/8156596b-9544-4169-bfce-cbf6b895a912" />
+
+ - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
 <img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
 
 ## Sprint Retrospective
