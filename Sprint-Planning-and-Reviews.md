@@ -34,13 +34,13 @@ Connor McRae: (US XX.XX.XX) [estimated time: ]
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [ ] create DB, link DB to project
- - [ ] design DB schema (what collections we need, determine unique IDs for each collection)
+ - [x] create DB, link DB to project
+ - [x] design DB schema (what collections we need, determine unique IDs for each collection)
    - profile: device ID
    - event class: Firebase ID (unique to a collection)
    - ... other saved shit
- - [ ] BASIC DB connector class
- - [ ] BASIC event class, event manager
+ - [x] BASIC DB connector class
+ - [x] BASIC event class, event manager
  - [ ] unit tests
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
