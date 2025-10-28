@@ -25,12 +25,14 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
 
  - [ ] intent unit tests for navigation bar fragment
  - [ ] intent unit tests for entrant my events <-> organizer my events activity navigation
+ - [ ] update uml
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
  - [ ] BASIC profile class, profile manager
  - [ ] (stretch) BASIC notification class, notification manager
  - [ ] unit tests
+ - [ ] update uml
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
@@ -42,6 +44,7 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
  - [x] BASIC DB connector class
  - [x] BASIC event class, event manager
  - [ ] unit tests
+ - [ ] update uml
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
@@ -54,10 +57,12 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
  - [ ] have login navigate to search activity, signup to signup fragment, then to search activity
  - [ ] intent unit tests
  - [ ] event details fragment mockup
+ - [ ] update uml
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
  - [ ] profile activity UI, includes Settings fragment
+ - [ ] update uml
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
@@ -69,6 +74,8 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
  - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
 <img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
+
+ - [ ] update uml
 
 ## Sprint Retrospective
 ### What went well
