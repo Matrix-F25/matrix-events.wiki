@@ -97,7 +97,7 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 ### Current system state
 *
 
-# Sprint 2: October XX - November XX
+# Sprint 2: October 29 - November 02
 ## Sprint Planning
 
 click an event and display its details in the event details fragment
