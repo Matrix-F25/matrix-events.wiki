@@ -79,17 +79,20 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 ## Sprint Retrospective
 ### What went well
-* 
+* App thats runs, good organization of the project. We now have a good starting point
 
 ### What could be improved
-* 
+* More communication between the team. Do not make assumptions.
 
 ## Sprint Review
 ### Work completed
-* 
+* Navigation bar
+* EventManager and DBConnector
 
 ### Work not completed
-* 
+* Profile
+* Unit tests
+* UML updates
 
 ### Current system state
 *
