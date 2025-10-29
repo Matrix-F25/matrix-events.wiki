@@ -29,8 +29,8 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [x] BASIC profile class, profile manager
- - [x] (stretch) BASIC notification class, notification manager
+ - [ ] BASIC profile class, profile manager
+ - [ ] (stretch) BASIC notification class, notification manager
  - [ ] unit tests
  - [ ] update uml
 
@@ -99,6 +99,15 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 # Sprint 2: October XX - November XX
 ## Sprint Planning
+
+event list in event search page
+click an event and display its details in the event details fragment
+join / leave event in event details fragment US 01.01.01 + US 01.01.02
+flesh out Event class
+organizer activity create event button -> create event fragment
+ability to create an event from create event fragment
+
+
 ### User Stories Planned and Assigned
 * Connor Udal: (US XX.XX.XX) [estimated time: ]
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
