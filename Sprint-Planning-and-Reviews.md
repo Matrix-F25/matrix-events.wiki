@@ -16,11 +16,11 @@
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
- - [ ] navigation bar fragment (class + .xml), need image buttons that navigate to all activities
- - [ ] connect navigation bar to ALL activity pages (constraint layout bottom, right, left)
+ - [x] navigation bar fragment (class + .xml), need image buttons that navigate to all activities
+ - [x] connect navigation bar to ALL activity pages (constraint layout bottom, right, left)
 <img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
 
- - [ ] entrant my events <-> organizer my events activity navigation
+ - [x] entrant my events <-> organizer my events activity navigation
 <img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
 
  - [ ] intent unit tests for navigation bar fragment
