@@ -106,20 +106,48 @@ click an event and display its details in the event details fragment
 
 join / leave event in event details fragment US 01.01.01 + US 01.01.02
 
-flesh out Event class
 
-organizer activity create event button -> create event fragment
-
-ability to create an event from create event fragment
-
+profile page update profile information US 01.02.02
 
 ### User Stories Planned and Assigned
 * Connor Udal: (US XX.XX.XX) [estimated time: ]
 * Connor McRae: (US XX.XX.XX) [estimated time: ]
+
+ - flesh out the profile class
+ - Profile manager
+   - provide ability to check if profile exists (by device ID)
+
 * Albert Ganut: (US XX.XX.XX) [estimated time: ]
+
+ - signup page create a profile US 01.02.01
+ - login button check if device id exists in database
+   - if yes go to event search
+   - if no toast
+
 * Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+
+ - flesh out Event class
+ - Event manager
+   - provide ability to check if event exists (by event name)
+
 * Greg Madro: (US XX.XX.XX) [estimated time: ]
+
+ - create Profile activity UI
+ - create settings fragment UI
+ - connect Profile activity with settings fragment (in the ProfileActivity class, on settings button press, inflate settings fragment)
+ - on ProfileActivity class startup, get current Profile from Profile Manager, add these fields into the ProfileActivity UI
+ - provide ability to edit these fields
+ - on update button press
+   - check if all have data
+   - call Profile manager update
+
 * Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
+
+ - organizer activity: add create event button -> inflate create event fragment
+ - get information from create event fragment, use EventManager to create this event
+   - check that required fields have been inputted, else toast
+   - check with EventManager that name does not already exists, else toast
+   - EventManager create event
 
 ## Sprint Retrospective
 ### What went well
