@@ -48,15 +48,15 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - [ ] rework figma login + signup UI
+ - [x] rework figma login + signup UI
    - no password, only device ID. 
    - check if device ID exists in DB (query profile manager)
    - If device ID DNE in DB, must input profile information and request profile create from profile manager
    - navigate to event search activity after login / signup
- - [ ] assume main activity IS login/sign up activity.
- - [ ] have login navigate to search activity, signup to signup fragment, then to search activity
+ - [x] assume main activity IS login/sign up activity.
+ - [x] have login navigate to search activity, signup to signup fragment, then to search activity
  - [ ] intent unit tests
- - [ ] event details fragment mockup
+ - [x] event details fragment mockup
  - [ ] update uml
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
@@ -66,10 +66,10 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ] event create page fragment
+ - [x] event create page fragment
 <img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
 
- - [ ] event list view fragment:
+ - [x] event list view fragment:
 <img width="796" height="145" alt="image" src="https://github.com/user-attachments/assets/8156596b-9544-4169-bfce-cbf6b895a912" />
 
  - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
