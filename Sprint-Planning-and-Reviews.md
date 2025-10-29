@@ -129,12 +129,14 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
  - login button check if device id exists in database
    - if yes go to event search
    - if no toast
+ - fix the event details page bruh
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
  - flesh out Event class
  - Event manager
    - provide ability to check if event exists (by event name)
+ - how to do waiting list stuff, add functionality to event manager
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
