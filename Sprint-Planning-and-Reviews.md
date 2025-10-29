@@ -101,10 +101,15 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 ## Sprint Planning
 
 event list in event search page
+
 click an event and display its details in the event details fragment
+
 join / leave event in event details fragment US 01.01.01 + US 01.01.02
+
 flesh out Event class
+
 organizer activity create event button -> create event fragment
+
 ability to create an event from create event fragment
 
 
