@@ -100,13 +100,9 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 # Sprint 2: October XX - November XX
 ## Sprint Planning
 
-event list in event search page
-
 click an event and display its details in the event details fragment
 
 join / leave event in event details fragment US 01.01.01 + US 01.01.02
-
-profile page update profile information US 01.02.02
 
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
