@@ -116,6 +116,7 @@ profile page update profile information US 01.02.02
  - flesh out the profile class
  - Profile manager
    - provide ability to check if profile exists (by device ID)
+   - get profile (device ID)
 
 * Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
