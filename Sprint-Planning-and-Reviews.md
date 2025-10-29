@@ -29,8 +29,8 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [ ] BASIC profile class, profile manager
- - [ ] (stretch) BASIC notification class, notification manager
+ - [x] BASIC profile class, profile manager
+ - [x] (stretch) BASIC notification class, notification manager
  - [ ] unit tests
  - [ ] update uml
 
