@@ -16,47 +16,23 @@
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
- - [x] navigation bar fragment (class + .xml), need image buttons that navigate to all activities
- - [x] connect navigation bar to ALL activity pages (constraint layout bottom, right, left)
-<img width="358" height="89" alt="image" src="https://github.com/user-attachments/assets/5ecc3b6a-dd34-45e3-ad02-d4e2c588d1cb" />
-
- - [x] entrant my events <-> organizer my events activity navigation
-<img width="398" height="72" alt="image" src="https://github.com/user-attachments/assets/1dfd85b4-1e2f-429a-828c-f3ffbe8c8fcc" />
-
  - [ ] intent unit tests for navigation bar fragment
  - [ ] intent unit tests for entrant my events <-> organizer my events activity navigation
  - [ ] update uml
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [x] BASIC profile class, profile manager
- - [x] (stretch) BASIC notification class, notification manager
  - [ ] unit tests
  - [ ] update uml
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [x] create DB, link DB to project
- - [x] design DB schema (what collections we need, determine unique IDs for each collection)
-   - profile: device ID
-   - event class: Firebase ID (unique to a collection)
-   - ... other saved shit
- - [x] BASIC DB connector class
- - [x] BASIC event class, event manager
  - [ ] unit tests
  - [ ] update uml
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - [x] rework figma login + signup UI
-   - no password, only device ID. 
-   - check if device ID exists in DB (query profile manager)
-   - If device ID DNE in DB, must input profile information and request profile create from profile manager
-   - navigate to event search activity after login / signup
- - [x] assume main activity IS login/sign up activity.
- - [x] have login navigate to search activity, signup to signup fragment, then to search activity
  - [ ] intent unit tests
- - [x] event details fragment mockup
  - [ ] update uml
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
@@ -65,12 +41,6 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
  - [ ] update uml
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
-
- - [x] event create page fragment
-<img width="292" height="632" alt="image" src="https://github.com/user-attachments/assets/6e16fcaf-58a5-4226-bdf4-561bb698dfde" />
-
- - [x] event list view fragment:
-<img width="796" height="145" alt="image" src="https://github.com/user-attachments/assets/8156596b-9544-4169-bfce-cbf6b895a912" />
 
  - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
 <img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
@@ -86,8 +56,39 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 ## Sprint Review
 ### Work completed
-* Navigation bar
-* EventManager and DBConnector
+
+Connor Udal:
+
+ - [x] navigation bar fragment (class + .xml), need image buttons that navigate to all activities
+ - [x] connect navigation bar to ALL activity pages (constraint layout bottom, right, left)
+ - [x] entrant my events <-> organizer my events activity navigation
+
+Connor McRae: (US XX.XX.XX) [estimated time: ]
+
+ - [x] BASIC profile class, profile manager
+ - [x] (stretch) BASIC notification class, notification manager
+
+Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+
+ - [x] create DB, link DB to project
+ - [x] design DB schema (what collections we need, determine unique IDs for each collection)
+   - profile: device ID
+   - event class: Firebase ID (unique to a collection)
+   - ... other saved shit
+ - [x] BASIC DB connector class
+ - [x] BASIC event class, event manager
+
+Albert Ganut: (US XX.XX.XX) [estimated time: ]
+
+ - [x] rework figma login + signup UI
+ - [x] assume main activity IS login/sign up activity.
+ - [x] have login navigate to search activity, signup to signup fragment, then to search activity
+ - [x] event details fragment mockup
+
+Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
+
+ - [x] event create page fragment
+ - [x] event list view fragment
 
 ### Work not completed
 * Profile
