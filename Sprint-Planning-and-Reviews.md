@@ -43,8 +43,6 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
  - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
-<img width="355" height="763" alt="image" src="https://github.com/user-attachments/assets/86d29219-fba9-48a4-b8f4-8e08d9a22948" />
-
  - [ ] update uml
 
 ## Sprint Retrospective
