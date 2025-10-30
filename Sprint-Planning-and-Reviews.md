@@ -133,6 +133,7 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
  - Event manager
    - provide ability to check if event exists (by event name)
  - how to do waiting list stuff, add functionality to event manager
+ - automatic lottery selection in DB backend?
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
