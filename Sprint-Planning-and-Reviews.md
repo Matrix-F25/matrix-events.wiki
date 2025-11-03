@@ -199,10 +199,9 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
  - [ ] Make ProfileActivity and SettingsFragment ModelView (must implement View)
  - [ ] UML !!!! anything and everything
 
-
  - [ ] Email Jakaria about what filters EXACTLY should be implemented
- - [ ] Edit the EventSearchActivity to include the UI elements for event search
- - [ ] Create an 
+ - [ ] Edit the EventSearchActivity to include the UI elements for event search parameters
+ - [ ] Only show events corresponding to selected search criteria (do all filtering in the view, in update() ?)
  - [ ] 
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
