@@ -168,3 +168,54 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 ### Current system status
 *
+
+# Sprint 3: November 02 - November 05
+## Sprint Planning
+
+click an event and display its details in the event details fragment
+
+join / leave event in event details fragment US 01.01.01 + US 01.01.02
+
+### User Stories Planned and Assigned
+Connor Udal: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+
+Connor McRae: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+
+Albert Ganut: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+
+Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+ - [ ] how to do waiting list stuff, add functionality to event manager
+ - [ ] automatic lottery selection in DB backend?
+
+Greg Madro: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+
+Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
+
+ - [ ]
+
+## Sprint Retrospective
+### What went well
+* 
+
+### What could be improved
+* 
+
+## Sprint Review
+### Work completed
+* 
+
+### Work not completed
+* 
+
+### Current system status
+*
