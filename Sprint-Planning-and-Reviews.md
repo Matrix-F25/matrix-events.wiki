@@ -197,7 +197,9 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - [ ]
+ - [ ] Email Jakaria about what filters EXACTLY should be implemented
+ - [ ] Edit the EventSearchActivity to include the UI elements for event search
+ - [ ] Create an 
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
