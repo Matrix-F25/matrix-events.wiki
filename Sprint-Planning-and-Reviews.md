@@ -108,30 +108,30 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - flesh out the profile class
- - Profile manager
+ - [x] flesh out the profile class
+ - [x] Profile manager
    - provide ability to check if profile exists (by device ID)
    - get profile (device ID)
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - signup page create a profile US 01.02.01
- - login button check if device id exists in database
+ - [x] signup page create a profile US 01.02.01
+ - [x] login button check if device id exists in database
    - if yes go to event search
    - if no toast
- - fix the event details page bruh
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [] in search activity: create a listview that display the Events
+ - [x] in search activity: create a listview that display the Events
    - get events from Event manager
    - array adapter from Event class to fragment_event_list_view.xml
    - add on item click listener for the event listview
- - flesh out Event class
- - Event manager
+ - [x] event details page
+ - [x] flesh out Event class
+ - [x] Event manager
    - provide ability to check if event exists (by event name)
- - how to do waiting list stuff, add functionality to event manager
- - automatic lottery selection in DB backend?
+ - [ ] how to do waiting list stuff, add functionality to event manager
+ - [ ] automatic lottery selection in DB backend?
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
