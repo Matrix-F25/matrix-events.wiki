@@ -181,13 +181,19 @@ Connor McRae: (US XX.XX.XX) [estimated time: ]
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - [ ]
+ - [ ] Notification activity UI, notification fragment pop-up
+ - [ ] Work with Nik on the Notification class, NotificationManager
+ - [ ] Must be ModelView architecture, ie NotificationActivity and NotificationFragment must implement View
+    - See EventDetailsFragment on how to do NotificationFragment
+ - [ ] Properly dismiss notifications
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
+ - [ ] Work with Albert on the Notification class, NotificationManager
  - [ ] join / leave event in event details fragment US 01.01.01 + US 01.01.02
  - [ ] how to do waiting list stuff, add functionality to event manager
  - [ ] automatic lottery selection in DB backend?
+ - [ ] notifications on selected and not selected
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
