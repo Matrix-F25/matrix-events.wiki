@@ -101,7 +101,7 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
 click an event and display its details in the event details fragment
 
-join / leave event in event details fragment US 01.01.01 + US 01.01.02
+
 
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
@@ -126,7 +126,7 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
    - get events from Event manager
    - array adapter from Event class to fragment_event_list_view.xml
    - add on item click listener for the event listview
- - [x] event details page
+ - [x] click an event and display its details in the event details fragment
  - [x] flesh out Event class
  - [x] Event manager
    - provide ability to check if event exists (by event name)
@@ -172,10 +172,6 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 # Sprint 3: November 02 - November 05
 ## Sprint Planning
 
-click an event and display its details in the event details fragment
-
-join / leave event in event details fragment US 01.01.01 + US 01.01.02
-
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
@@ -191,7 +187,7 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [ ]
+ - [ ] join / leave event in event details fragment US 01.01.01 + US 01.01.02
  - [ ] how to do waiting list stuff, add functionality to event manager
  - [ ] automatic lottery selection in DB backend?
 
