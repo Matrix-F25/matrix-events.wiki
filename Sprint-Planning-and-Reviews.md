@@ -177,6 +177,7 @@ Connor McRae: (US XX.XX.XX) [estimated time: ]
 
  - [ ] create event, fragment and test with firebase. Add generated QR Code (new class?)
  - [ ] Poster class. PosterEvent manager ?
+ - [ ] change EventDetailsPage with new information
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
