@@ -135,19 +135,19 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - create Profile activity UI
- - create settings fragment UI
- - connect Profile activity with settings fragment (in the ProfileActivity class, on settings button press, inflate settings fragment)
- - on ProfileActivity class startup, get current Profile from Profile Manager, add these fields into the ProfileActivity UI
- - provide ability to edit these fields
- - on update button press
+ - [ ] create Profile activity UI
+ - [ ] create settings fragment UI
+ - [ ] connect Profile activity with settings fragment (in the ProfileActivity class, on settings button press, inflate settings fragment)
+ - [ ] on ProfileActivity class startup, get current Profile from Profile Manager, add these fields into the ProfileActivity UI
+ - [ ] provide ability to edit these fields
+ - [ ] on update button press
    - check if all have data
    - call Profile manager update
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - organizer activity: add create event button -> inflate create event fragment
- - get information from create event fragment, use EventManager to create this event
+ - [ ] organizer activity: add create event button -> inflate create event fragment
+ - [ ] get information from create event fragment, use EventManager to create this event
    - check that required fields have been inputted, else toast
    - check with EventManager that name does not already exists, else toast
    - EventManager create event
