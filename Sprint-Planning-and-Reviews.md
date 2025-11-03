@@ -99,10 +99,6 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 # Sprint 2: October 29 - November 02
 ## Sprint Planning
 
-click an event and display its details in the event details fragment
-
-
-
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
@@ -193,9 +189,16 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
+ - [ ] Get rid of Account settings 
+ - [ ] Add a ProfileSettings class, store setting information
+    - Needs a no-arg constructor (required for firestore)
+    - Getter and setter for all attributes
+ - [ ] 
+ - [ ] Add ProfileSettings class to Profile
  - [ ] Email Jakaria about what filters EXACTLY should be implemented
  - [ ] Edit the EventSearchActivity to include the UI elements for event search
  - [ ] Create an 
+ - [ ] 
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
