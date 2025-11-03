@@ -142,11 +142,7 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ] organizer activity: add create event button -> inflate create event fragment
- - [ ] get information from create event fragment, use EventManager to create this event
-   - check that required fields have been inputted, else toast
-   - check with EventManager that name does not already exists, else toast
-   - EventManager create event
+ - [ ]
 
 ## Sprint Retrospective
 ### What went well
@@ -175,9 +171,14 @@ Connor Udal: (US XX.XX.XX) [estimated time: ]
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [ ] create event, fragment and test with firebase. Add generated QR Code (new class?)
+ - [ ] organizer activity: add create event button -> inflate create event fragment
+ - [ ] get information from create event fragment, use EventManager to create this event
+   - check that required fields have been inputted, else toast
+   - check with EventManager that name does not already exists, else toast
+   - EventManager create event
+ - [ ] Test event creation with firebase. Add generated QR Code (new class?)
  - [ ] Poster class. PosterEvent manager ?
- - [ ] change EventDetailsPage with new information
+ - [ ] change EventDetailsFragment with new information
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
@@ -213,7 +214,7 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ]
+ - [ ] QRCode activity. Work with Connor McRae on the QR code generation. Must be able to access device camera from app.
 
 ## Sprint Retrospective
 ### What went well
