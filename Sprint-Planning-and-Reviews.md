@@ -106,11 +106,6 @@ join / leave event in event details fragment US 01.01.01 + US 01.01.02
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
- - in search activity: create a listview that display the Events
-   - get events from Event manager
-   - array adapter from Event class to fragment_event_list_view.xml
-   - add on item click listener for the event listview
-
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
  - flesh out the profile class
@@ -128,6 +123,10 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
+ - [] in search activity: create a listview that display the Events
+   - get events from Event manager
+   - array adapter from Event class to fragment_event_list_view.xml
+   - add on item click listener for the event listview
  - flesh out Event class
  - Event manager
    - provide ability to check if event exists (by event name)
