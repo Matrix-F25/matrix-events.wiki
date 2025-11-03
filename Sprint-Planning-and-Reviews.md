@@ -193,7 +193,10 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
  - [ ] Add a ProfileSettings class, store setting information
     - Needs a no-arg constructor (required for firestore)
     - Getter and setter for all attributes
- - [ ] 
+ - [ ] Finish / cleanup profile + setting page functionalities
+    - profile delete
+    - profile logout
+ - [ ] Make ProfileActivity and SettingsFragment ModelView (must implement View)
  - [ ] Add ProfileSettings class to Profile
  - [ ] Email Jakaria about what filters EXACTLY should be implemented
  - [ ] Edit the EventSearchActivity to include the UI elements for event search
