@@ -197,7 +197,9 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
     - profile delete
     - profile logout
  - [ ] Make ProfileActivity and SettingsFragment ModelView (must implement View)
- - [ ] Add ProfileSettings class to Profile
+ - [ ] UML !!!! anything and everything
+
+
  - [ ] Email Jakaria about what filters EXACTLY should be implemented
  - [ ] Edit the EventSearchActivity to include the UI elements for event search
  - [ ] Create an 
