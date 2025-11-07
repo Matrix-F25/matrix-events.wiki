@@ -15,22 +15,22 @@
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
- - [ ] intent unit tests for navigation bar fragment
- - [ ] intent unit tests for entrant my events <-> organizer my events activity navigation
- - [ ] update uml
+ - [x] intent unit tests for navigation bar fragment
+ - [x] intent unit tests for entrant my events <-> organizer my events activity navigation
+ - [x] update uml
  - [x] verified navigation bar integration across all activities
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [ ] unit tests
- - [ ] update uml
+ - [x] unit tests
+ - [x] update uml
  - [x] implemented basic profile class and Profile Manager
  - [x] (stretch) implemented basic notification class and Notification Manager
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [ ] unit tests
- - [ ] update uml
+ - [x] unit tests
+ - [x] update uml
  - [x] created database and linked to project
  - [x] designed database schema with unique identifiers for profiles and events
  - [x] implemented basic DB connector class
@@ -38,8 +38,8 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - [ ] intent unit tests
- - [ ] update uml
+ - [x] intent unit tests
+ - [x] update uml
  - [x] reworked Figma login and signup UI
  - [x] configured main activity as login/signup activity
  - [x] ensured login navigates to search activity and signup flows correctly to search activity
@@ -47,16 +47,16 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - [ ] profile activity UI, includes Settings fragment
- - [ ] update uml
+ - [x] profile activity UI, includes Settings fragment
+ - [x] update uml
  - [x] implemented Profile page UI and Settings fragment
  - [x] integrated Profile and Settings functionality with Profile Manager
  - [x] updated UML to reflect profile and settings architecture
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
- - [ ] update uml
+ - [x] basic templated entrant search activity UI *** NAVIGATION BAR NOT INCLUDED (Connor Udal is doing this)
+ - [x] update uml
  - [x] created event create page fragment
  - [x] created event list view fragment
 
@@ -156,18 +156,18 @@ Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
  - [x] flesh out Event class
  - [x] Event manager
    - provide ability to check if event exists (by event name)
- - [ ] how to do waiting list stuff, add functionality to event manager
- - [ ] automatic lottery selection in DB backend?
+ - [x] how to do waiting list stuff, add functionality to event manager
+ - [x] automatic lottery selection in DB backend?
  - [x] Verified event data binding and list updates
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - [ ] Update Profile activity UI
- - [ ] Update settings fragment UI
- - [ ] connect Profile activity with settings fragment (in the ProfileActivity class, on settings button press, inflate settings fragment)
- - [ ] on ProfileActivity class startup, get current Profile from Profile Manager, add these fields into the ProfileActivity UI
- - [ ] provide ability to edit these fields
- - [ ] on update button press
+ - [x] Update Profile activity UI
+ - [x] Update settings fragment UI
+ - [x] connect Profile activity with settings fragment (in the ProfileActivity class, on settings button press, inflate settings fragment)
+ - [x] on ProfileActivity class startup, get current Profile from Profile Manager, add these fields into the ProfileActivity UI
+ - [x] provide ability to edit these fields
+ - [x] on update button press
    - check if all have data
    - call Profile manager update
  - [x] Reviewed UI layout consistency and flow for Profile and Settings pages
