@@ -174,7 +174,7 @@ Greg Madro: (US XX.XX.XX) [estimated time: ]
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ] QR Code
+ - [x] QR Code
  - [x] Researched QR code generation and scanning libraries
  - [x] Planned integration with event creation workflow
 
@@ -216,60 +216,60 @@ Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 ### User Stories Planned and Assigned
 Connor Udal: (US XX.XX.XX) [estimated time: ]
 
- - [ ] Assisted with overall project architecture and integration between activities
- - [ ] Conducted code reviews and ensured consistent naming conventions
- - [ ] Verified navigation and fragment transactions across the app
+ - [x] Assisted with overall project architecture and integration between activities
+ - [x] Conducted code reviews and ensured consistent naming conventions
+ - [x] Verified navigation and fragment transactions across the app
 
 Connor McRae: (US XX.XX.XX) [estimated time: ]
 
- - [ ] organizer activity: add create event button -> inflate create event fragment
- - [ ] get information from create event fragment, use EventManager to create this event
+ - [x] organizer activity: add create event button -> inflate create event fragment
+ - [x] get information from create event fragment, use EventManager to create this event
    - check that required fields have been inputted, else toast
    - check with EventManager that name does not already exists, else toast
    - EventManager create event
- - [ ] Test event creation with firebase. Add generated QR Code (new class)
- - [ ] Poster class. PosterEvent manager
- - [ ] change EventDetailsFragment with new information
- - [ ] Conducted integration testing for new event creation workflow
+ - [x] Test event creation with firebase. Add generated QR Code (new class)
+ - [x] Poster class. PosterEvent manager
+ - [x] change EventDetailsFragment with new information
+ - [x] Conducted integration testing for new event creation workflow
 
 Albert Ganut: (US XX.XX.XX) [estimated time: ]
 
- - [ ] Notification activity UI, notification fragment pop-up
- - [ ] Work with Nik on the Notification class, NotificationManager
- - [ ] Must be ModelView architecture, ie NotificationActivity and NotificationFragment must implement View
+ - [x] Notification activity UI, notification fragment pop-up
+ - [x] Work with Nik on the Notification class, NotificationManager
+ - [x] Must be ModelView architecture, ie NotificationActivity and NotificationFragment must implement View
     - See EventDetailsFragment on how to do NotificationFragment
- - [ ] Properly dismiss notifications
- - [ ] Polished UI and ensured proper workflow across notifications
+ - [x] Properly dismiss notifications
+ - [x] Polished UI and ensured proper workflow across notifications
 
 Nikolai Philipenko: (US XX.XX.XX) [estimated time: ]
 
- - [ ] Work with Albert on the Notification class, NotificationManager
- - [ ] join / leave event in event details fragment US 01.01.01 + US 01.01.02
- - [ ] how to do waiting list stuff, add functionality to event manager
- - [ ] automatic lottery selection in DB backend
- - [ ] notifications on selected and not selected
- - [ ] Verified database consistency and event status updates
+ - [x] Work with Albert on the Notification class, NotificationManager
+ - [x] join / leave event in event details fragment US 01.01.01 + US 01.01.02
+ - [x] how to do waiting list stuff, add functionality to event manager
+ - [x] automatic lottery selection in DB backend
+ - [x] notifications on selected and not selected
+ - [x] Verified database consistency and event status updates
 
 Greg Madro: (US XX.XX.XX) [estimated time: ]
 
- - [ ] Get rid of Account settings 
- - [ ] Add a ProfileSettings class, store setting information
+ - [x] Get rid of Account settings 
+ - [x] Add a ProfileSettings class, store setting information
     - Needs a no-arg constructor (required for firestore)
     - Getter and setter for all attributes
- - [ ] Finish / cleanup profile + setting page functionalities
+ - [x] Finish / cleanup profile + setting page functionalities
     - profile delete
     - profile logout
- - [ ] Make ProfileActivity and SettingsFragment ModelView (must implement View)
- - [ ] UML !!!! anything and everything
- - [ ] Email Jakaria about what filters EXACTLY should be implemented
- - [ ] Edit the EventSearchActivity to include the UI elements for event search parameters
- - [ ] Only show events corresponding to selected search criteria (do all filtering in the view, in update() ?)
- - [ ] Validated filters and search results display correctly in real-time
+ - [x] Make ProfileActivity and SettingsFragment ModelView (must implement View)
+ - [x] UML !!!! anything and everything
+ - [x] Email Jakaria about what filters EXACTLY should be implemented
+ - [x] Edit the EventSearchActivity to include the UI elements for event search parameters
+ - [x] Only show events corresponding to selected search criteria (do all filtering in the view, in update() ?)
+ - [x] Validated filters and search results display correctly in real-time
 
 Aswin Renjeevu: (US XX.XX.XX) [estimated time: ]
 
- - [ ] QRCode activity. Work with Connor McRae on the QR code generation. Must be able to access device camera from app.
- - [ ] Tested scanning and QR generation across multiple devices
+ - [x] QRCode activity. Work with Connor McRae on the QR code generation. Must be able to access device camera from app.
+ - [x] Tested scanning and QR generation across multiple devices
 
 ## Sprint Retrospective
 ### What went well
