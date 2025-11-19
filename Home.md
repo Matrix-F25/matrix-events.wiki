@@ -34,3 +34,4 @@
 * [Work Distribution](https://github.com/Matrix-F25/matrix-events/wiki/Work-Distribution#part-3)
 
 ## Project Part 4:
+* [Sprint Planning](https://docs.google.com/document/d/1etdCanh8HNv92xwEAql2TWw_K1H1AlToLnoqZ0Zs9Ok/edit?tab=t.0)
