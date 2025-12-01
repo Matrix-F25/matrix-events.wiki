@@ -14,6 +14,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/Matrix-F25/matrix-events/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [CRC Cards](https://github.com/Matrix-F25/matrix-events/wiki/CRC-Cards)
 * [Work Distribution](https://github.com/Matrix-F25/matrix-events/wiki/Work-Distribution#part-2)
+* [User Interface Mockups and Storyboard Sequence Part 4]
 
 
 ### Risk Level:
@@ -35,3 +36,4 @@
 ## Project Part 4:
 * [Sprint Planning and Reviews](https://github.com/Matrix-F25/matrix-events/wiki/Project-Part-4:-Sprint-Planning-and-Reviews)
 * [UML Class Diagram](https://github.com/Matrix-F25/matrix-events/wiki/Project-Part-4:-UML-Class-Diagrams)
+* [User Interface Mockups and Storyboard Sequences Part 4] 
