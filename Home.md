@@ -34,4 +34,4 @@
 
 ## Project Part 4:
 * [Sprint Planning and Reviews](https://github.com/Matrix-F25/matrix-events/wiki/Project-Part-4:-Sprint-Planning-and-Reviews)
-* [UML Class Diagram] (https://github.com/Matrix-F25/matrix-events/wiki/Project-Part-4:-UML-Class-Diagrams)
+* [UML Class Diagram](https://github.com/Matrix-F25/matrix-events/wiki/Project-Part-4:-UML-Class-Diagrams)
