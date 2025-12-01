@@ -1,1 +1,1 @@
-<img width="5424" height="4634" alt="project_uml drawio" src="https://github.com/user-attachments/assets/bf60b730-a96a-40ce-823c-e05302947b54" />
+<img width="5424" height="2000" alt="project_uml drawio" src="https://github.com/user-attachments/assets/bf60b730-a96a-40ce-823c-e05302947b54" />
