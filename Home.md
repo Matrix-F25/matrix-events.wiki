@@ -8,7 +8,6 @@
 | Albert Ganut | ganut | albertganut |
 | Nikolai Philipenko | nphilipe | nikphillydev |
 | Greg Madro | gmadro | gmadro5 |
-| Aswin Renjeevu | renjeevu | Ashmark001 |
 
 ## Project Part 2:
 * [Product Backlog](https://github.com/orgs/Matrix-F25/projects/5)
