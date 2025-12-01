@@ -34,4 +34,4 @@
 
 ## Project Part 4:
 * [Sprint Planning](https://docs.google.com/document/d/1etdCanh8HNv92xwEAql2TWw_K1H1AlToLnoqZ0Zs9Ok/edit?tab=t.0)
-* [UML Class Diagram]
+* [UML Class Diagram] 
