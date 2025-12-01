@@ -76,7 +76,7 @@ Albert Ganut: (US XX.XX.XX) [estimated time: ]
 Greg Madro: (US XX.XX.XX) [estimated time: ]
  - [x] Add a search bar with a dropdown menu for filtering by **name, description, and location**.
  - [x] Implement **Event Filter Search** (US 01.01.04).
- - [x] Remove unnecessary in-app elements ("in-app shit").
+ - [x] Remove unnecessary in-app elements.
  - [x] Implement **push notifications** and add **user toggles** for control.
  - [x] Test push notification implementation thoroughly.
  - [x] Implement **Push Notification Opt-Out** (US 01.04.03).
