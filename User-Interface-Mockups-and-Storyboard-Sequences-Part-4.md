@@ -12,6 +12,8 @@
 
 ### Entrant My Events View and Accepting an Event
 <img width="1123" height="607" alt="Screenshot 2025-12-03 074339" src="https://github.com/user-attachments/assets/78c068ac-0247-4f9d-a269-dfa5f8056643" />
+
+### Entrant Updating Profile and Settings
 <img width="1266" height="446" alt="Screenshot 2025-12-03 064755" src="https://github.com/user-attachments/assets/9dbc7607-6ebf-4e24-a23c-5848b6bf6931" />
 
 ### Entrant Notification Manager
